@@ -34,9 +34,12 @@
   const propsHtml = (items) => '<dl class="props">' + items.map(([k, v]) => "<dt>" + E(k) + "</dt><dd>" + v + "</dd>").join("") + "</dl>";
   const linksHtml = (links) => {
     if (!links || !links.length) return "";
-    return '<ul class="links">' + links.map((s) =>
-      '<li><a href="' + esc(s.href) + '" target="_blank" rel="noopener noreferrer"><span class="link-title">' + E(s.title) + '</span><span class="link-site">' + E(s.site) + "</span></a></li>"
-    ).join("") + "</ul>";
+    return '<ul class="links">' + links.map((s) => {
+      const inner = '<span class="link-title">' + E(s.title) + '</span><span class="link-site">' + E(s.site) + "</span>";
+      return s.href
+        ? '<li><a href="' + esc(s.href) + '" target="_blank" rel="noopener noreferrer">' + inner + "</a></li>"
+        : '<li><div class="link-nolink">' + inner + "</div></li>";
+    }).join("") + "</ul>";
   };
 
   const globe = window.createGlobe({
@@ -133,6 +136,16 @@
     });
     $("sections").innerHTML = html;
   }
+  function renderChangelog() {
+    const box = $("changelog");
+    if (!box) return;
+    const items = D.changelog || [];
+    box.hidden = !items.length && !D.changelogHeading;
+    setText("h-changelog", tt(D.changelogHeading) || "");
+    $("changelog-list").innerHTML = items.map((c) =>
+      '<li class="tl"><div class="tl-date">' + E(c.time) + '</div><div class="tl-body"><p>' + E(c) + "</p></div></li>"
+    ).join("");
+  }
   const renderLegend = () => {
     $("legend").innerHTML = D.legend.map((l) => '<span class="legend-item k-' + esc(l.k) + '"><i></i>' + E(l.label) + "</span>").join("");
   };
@@ -195,7 +208,7 @@
     renderStatic();
     seg($("map-seg"), () => state.filter, setMapFilter);
     seg($("list-seg"), () => state.listFilter, setListFilter);
-    renderCitySelect(); renderCityPanel(); renderTable(); renderSections(); renderLegend();
+    renderCitySelect(); renderCityPanel(); renderTable(); renderSections(); renderChangelog(); renderLegend();
     globe.refresh();
   }
   function setLang(code) {

@@ -199,9 +199,9 @@
   }
  },
  "lastUpdated": {
-  "zh": "最后更新：2026年12月8日 12:41（柏林时间 CET）",
-  "en": "Last updated: Dec 8, 2026 12:41 (Berlin time, CET)",
-  "ko": "최종 업데이트: 2026년 12월 8일 12:41(베를린 시간 CET)"
+  "zh": "最后更新：2026年12月8日 17:30（柏林时间 CET）",
+  "en": "Last updated: Dec 8, 2026 17:30 (Berlin time, CET)",
+  "ko": "최종 업데이트: 2026년 12월 8일 17:30(베를린 시간 CET)"
  },
  "poster": "poster_v2.png",
  "posterAlt": {
@@ -233,6 +233,14 @@
     "zh": "即将举行（已有时间或地点）",
     "en": "Upcoming (time or place known)",
     "ko": "예정(시간 또는 장소 확정)"
+   }
+  },
+  {
+   "k": "unconfirmed",
+   "label": {
+    "zh": "已有时间地点，待确认",
+    "en": "Time and place known, unconfirmed",
+    "ko": "시간·장소 있음, 확인 대기"
    }
   },
   {
@@ -293,6 +301,11 @@
    "zh": "仅有讨论",
    "en": "Discussion only",
    "ko": "논의만 있음"
+  },
+  "unconfirmed": {
+   "zh": "待确认（已有时间地点）",
+   "en": "Unconfirmed (time and place known)",
+   "ko": "확인 대기(시간·장소 있음)"
   }
  },
  "regionLabels": {
@@ -2649,44 +2662,44 @@
    "region": "eu",
    "lat": 52.373,
    "lng": 4.893,
-   "kind": "prep",
+   "kind": "unconfirmed",
    "events": [
     {
      "title": {
-      "zh": "阿姆斯特丹亚裔游行（筹备中）",
-      "en": "Amsterdam Asian march (in preparation)",
-      "ko": "암스테르담 아시아계 행진(준비 중)"
+      "zh": "梁先生和平悼念与声援集会（待确认）",
+      "en": "Peaceful memorial and solidarity rally for Jacky (unconfirmed)",
+      "ko": "재키 평화 추모·연대 집회 (확인 대기)"
      },
      "date": {
-      "zh": "未定",
-      "en": "TBD",
-      "ko": "미정"
+      "zh": "2026年12月12日（六）",
+      "en": "Sat, Dec 12, 2026",
+      "ko": "2026년 12월 12일(토)"
      },
      "time": {
-      "zh": "未定",
-      "en": "TBD",
-      "ko": "미정"
+      "zh": "13:00–18:00",
+      "en": "13:00–18:00",
+      "ko": "13:00–18:00"
      },
      "venue": {
-      "zh": "未知",
-      "en": "Unknown",
-      "ko": "알 수 없음"
+      "zh": "Museumplein 19, 1071 DJ Amsterdam, Netherlands（美国驻阿姆斯特丹总领事馆附近的 Museumplein 公共区域；最终安排以市政府要求为准）",
+      "en": "Museumplein 19, 1071 DJ Amsterdam, Netherlands (the public area of Museumplein near the US Consulate General; final arrangements follow the municipality's requirements)",
+      "ko": "Museumplein 19, 1071 DJ Amsterdam, Netherlands (미국 총영사관 인근 Museumplein 공공 구역; 최종 배치는 시청 요구에 따름)"
      },
      "org": {
-      "zh": "有网友（Threads）在寻找共同组织者；另有网友也想发起或想参加；鹿特丹有人表示有兴趣",
-      "en": "A Threads user is looking for co-organizers; others also want to organize or attend; someone in Rotterdam is interested",
-      "ko": "한 Threads 이용자가 공동 주최자를 찾는 중; 주최하거나 참석하고 싶다는 이용자도 있음; 로테르담에서도 관심 표명"
+      "zh": "待确认（来源为微信朋友圈转发的海报）",
+      "en": "Unconfirmed (source: poster shared on WeChat Moments)",
+      "ko": "확인 대기(출처: 위챗 모멘트에 공유된 포스터)"
      },
      "join": {
-      "zh": "加入下方来源里的两个 Threads 群聊",
-      "en": "Join the two Threads group chats linked below",
-      "ko": "아래 두 개의 Threads 그룹 채팅에 참여"
+      "zh": "出发前请留意公开公告；也可以加入下方的两个 Threads 筹备群聊了解进展",
+      "en": "Watch for a public announcement before going; you can also join the two Threads planning group chats below for updates",
+      "ko": "가기 전에 공개 공지를 확인하세요. 아래 두 개의 Threads 준비 그룹 채팅에 참여해 진행 상황을 알 수도 있습니다"
      },
-     "kind": "prep",
+     "kind": "unconfirmed",
      "note": {
-      "zh": "海牙、乌得勒支未找到已公布活动",
-      "en": "No announced events found in The Hague or Utrecht",
-      "ko": "헤이그, 위트레흐트에서는 발표된 행사를 찾지 못함"
+      "zh": "活动目的：悼念梁先生，向其家人表达慰问与支持，反对针对亚裔的种族歧视和暴力。信息来自微信朋友圈转发的海报，暂无公开链接，待公开来源确认。海牙、乌得勒支未找到已公布活动。",
+      "en": "Purpose: remember Jacky, express condolences and support to his family, and oppose racial discrimination and violence against Asians. Source: a poster shared on WeChat Moments, no public link yet; pending confirmation from a public source. No announced events found in The Hague or Utrecht.",
+      "ko": "목적: 재키를 기억하고, 유족에게 애도와 지지를 전하며, 아시아인에 대한 인종 차별과 폭력에 반대합니다. 출처: 위챗 모멘트에 공유된 포스터, 아직 공개 링크 없음; 공개 출처 확인 대기. 헤이그, 위트레흐트에서는 발표된 행사를 찾지 못했습니다."
      }
     }
    ],
@@ -2696,6 +2709,18 @@
     "ko": "Asian Raisins: 네덜란드 반아시아 인종주의 재단, 차별 대응 툴킷 발행(이번 사건 행사 주최자는 아님)"
    },
    "sources": [
+    {
+     "title": {
+      "zh": "阿姆斯特丹 12/12 Museumplein 和平悼念与声援集会海报",
+      "en": "Poster for the Amsterdam 12/12 Museumplein peaceful memorial and solidarity rally",
+      "ko": "암스테르담 12/12 Museumplein 평화 추모·연대 집회 포스터"
+     },
+     "site": {
+      "zh": "微信朋友圈转发的海报，暂无公开链接",
+      "en": "Poster shared on WeChat Moments, no public link yet",
+      "ko": "위챗 모멘트에 공유된 포스터, 아직 공개 링크 없음"
+     }
+    },
     {
      "title": {
       "zh": "“坐标阿姆斯特丹，想知道有没有可以参与的亚裔游行”",
@@ -4099,9 +4124,9 @@
    "type": "bullets",
    "items": [
     {
-     "zh": "欧洲陆地（巴黎、柏林、海德堡、阿姆斯特丹）：有人在筹备或讨论，但截至 12月8日 都没有公布日期和地点。鹿特丹只有人表示有兴趣，法兰克福只有人询问；海牙、乌得勒支没有找到活动。",
-     "en": "Continental Europe (Paris, Berlin, Heidelberg, Amsterdam): people are preparing or discussing, but as of Dec 8 no date or place is published. In Rotterdam someone only expressed interest, in Frankfurt someone only asked; no events were found in The Hague or Utrecht.",
-     "ko": "유럽 대륙(파리, 베를린, 하이델베르크, 암스테르담): 준비·논의는 있지만 12월 8일 현재 날짜와 장소는 공개되지 않았습니다. 로테르담은 관심 표명, 프랑크푸르트는 문의뿐이고 헤이그, 위트레흐트에서는 행사를 찾지 못했습니다."
+     "zh": "欧洲陆地（巴黎、柏林、海德堡）：有人在筹备或讨论，但截至 12月8日 都没有公布日期和地点。阿姆斯特丹：微信朋友圈转发的海报列出 12月12日（六）13:00–18:00 在 Museumplein 19 的和平悼念与声援集会，暂无公开链接，标为待确认。鹿特丹只有人表示有兴趣，法兰克福只有人询问；海牙、乌得勒支没有找到活动。",
+     "en": "Continental Europe (Paris, Berlin, Heidelberg): people are preparing or discussing, but as of Dec 8 no date or place is published. Amsterdam: a poster shared on WeChat Moments lists a peaceful memorial and solidarity rally on Sat, Dec 12, 13:00–18:00 at Museumplein 19; there is no public link yet, so it is marked unconfirmed. In Rotterdam someone only expressed interest, in Frankfurt someone only asked; no events were found in The Hague or Utrecht.",
+     "ko": "유럽 대륙(파리, 베를린, 하이델베르크): 준비·논의는 있지만 12월 8일 현재 날짜와 장소는 공개되지 않았습니다. 암스테르담: 위챗 모멘트에 공유된 포스터에 12월 12일(토) 13:00–18:00 Museumplein 19 평화 추모·연대 집회가 나와 있지만 아직 공개 링크가 없어 확인 대기로 표시했습니다. 로테르담은 관심 표명, 프랑크푸르트는 문의뿐이고 헤이그, 위트레흐트에서는 행사를 찾지 못했습니다."
     },
     {
      "zh": "日本：未找到任何集会，相关讨论只出现在 X 上。",
@@ -4135,5 +4160,32 @@
   "zh": "2026年11月25日，42岁的布鲁克林华人厨师梁杰财在纽约地铁遭三名未成年人殴打，12月4日不治身亡。此工具包实时汇总全球游行声援信息，与全球华人和亚裔社区站在一起。",
   "en": "On 25 November 2026, Liang Jie Cai, a 42-year-old Chinese chef in Brooklyn, was beaten by three minors on the New York subway and died on 4 December. This toolkit gathers solidarity march information worldwide in real time, standing with Chinese and Asian communities everywhere.",
   "ko": "2026년 11월 25일, 브루클린의 42세 중국계 요리사 량제차이가 뉴욕 지하철에서 미성년자 세 명에게 폭행당해 12월 4일 숨졌습니다. 이 툴킷은 전 세계 연대 행진 정보를 실시간으로 모아, 전 세계 중국계·아시아계 공동체와 함께합니다."
- }
+ },
+ "changelogHeading": {
+  "zh": "更新日志",
+  "en": "Update log",
+  "ko": "업데이트 기록"
+ },
+ "changelog": [
+  {
+   "time": {
+    "zh": "2026-12-08 17:30（柏林时间）",
+    "en": "2026-12-08 17:30 (Berlin time)",
+    "ko": "2026-12-08 17:30(베를린 시간)"
+   },
+   "zh": "新增阿姆斯特丹 12月12日 Museumplein 和平悼念与声援集会（13:00–18:00），标为待确认，等待公开来源。",
+   "en": "Added the Amsterdam 12/12 Museumplein peaceful memorial and solidarity rally (13:00–18:00) as unconfirmed, pending a public source.",
+   "ko": "암스테르담 12/12 Museumplein 평화 추모·연대 집회(13:00–18:00)를 확인 대기로 추가했습니다. 공개 출처 확인 대기 중."
+  },
+  {
+   "time": {
+    "zh": "2026-12-08",
+    "en": "2026-12-08",
+    "ko": "2026-12-08"
+   },
+   "zh": "网站上线：全球声援活动地球仪、各地活动列表与来源链接。",
+   "en": "Site launched: global solidarity events globe, event list by region and source links.",
+   "ko": "사이트 공개: 전 세계 연대 행사 지구본, 지역별 행사 목록, 출처 링크."
+  }
+ ]
 }

@@ -92,6 +92,10 @@ h3{font-family:var(--mono);font-size:16px;margin:24px 0 8px;color:var(--neon2)}
 /* discussion only: faint */
 .pin.k-talk{filter:none}
 .pin.k-talk .pin-dot{fill:#2b5a45;stroke:#143627}
+/* scheduled but unconfirmed: hollow cyan dot with dashed ring, steady (no animation) */
+.pin.k-unconfirmed{filter:none}
+.pin.k-unconfirmed .pin-glow{fill:var(--cyan);opacity:.1}
+.pin.k-unconfirmed .pin-dot{fill:#0b1a14;stroke:var(--cyan);stroke-width:2;stroke-dasharray:3 2}
 .controls{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .legend{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;color:var(--muted);font-size:13px}
 .legend-item{display:inline-flex;align-items:center;gap:7px}
@@ -100,6 +104,7 @@ h3{font-family:var(--mono);font-size:16px;margin:24px 0 8px;color:var(--neon2)}
 .legend-item.k-tbd i{background:#0b1a14;border:2px solid var(--neon);box-shadow:0 0 6px var(--neon)}
 .legend-item.k-held i{background:var(--neon);border-color:#021006}
 .legend-item.k-prep i{background:#1fae5a;box-shadow:0 0 5px #1fae5a;border-color:#021006}
+.legend-item.k-unconfirmed i{background:#0b1a14;border:2px dashed var(--cyan)}
 .field{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 8px;font-family:var(--mono);font-size:13px;color:var(--muted)}
 select{font:inherit;font-size:15px;padding:6px 10px;border-radius:3px;border:1px solid var(--border-strong);background:var(--surface);color:var(--text);max-width:100%}
 .card{border:1px solid var(--border);border-left:2px solid var(--neon2);border-radius:4px;padding:12px 14px;margin:10px 0;background:var(--surface)}
@@ -110,6 +115,8 @@ dl.props dd{margin:0;overflow-wrap:anywhere}
 .pill.k-upcoming,.pill.k-tbd,.pill.k-held{border-color:var(--neon);color:var(--neon);text-shadow:0 0 6px rgba(57,255,20,.5)}
 .pill.k-held{opacity:.8}
 .pill.k-prep{border-color:#1fae5a;color:#3fd07a}
+.pill.k-unconfirmed{border-style:dashed;border-color:var(--cyan);color:var(--cyan)}
+ul.links .link-nolink{display:flex;flex-direction:column;gap:2px;border:1px dashed var(--border-strong);border-radius:4px;padding:10px 12px;background:var(--surface);color:var(--text);overflow-wrap:anywhere}
 ul.links{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
 ul.links a{display:flex;flex-direction:column;gap:2px;border:1px solid var(--border);border-radius:4px;padding:10px 12px;text-decoration:none;background:var(--surface);color:var(--text);overflow-wrap:anywhere}
 ul.links a:hover{border-color:var(--neon);box-shadow:var(--glow)}
@@ -133,6 +140,9 @@ ol.timeline{list-style:none;margin:10px 0 0;padding:0;border-left:2px solid var(
 .tl-title{font-weight:600}
 .tl-body p{margin:4px 0 0}
 .tl-body ul.links{margin-top:8px}
+.changelog .tl{padding-bottom:16px}
+.changelog .tl:last-child{padding-bottom:0}
+.changelog .tl-date{color:var(--neon2)}
 .st{display:inline-block;font-family:var(--mono);font-size:11.5px;font-weight:500;padding:0 7px;border-radius:3px;border:1px solid var(--neon);color:var(--neon);margin-left:6px;vertical-align:1px}
 .st-partial .st,.st-unverified .st{border-color:var(--warn);color:var(--warn)}
 .st-plan .st{border-color:var(--cyan);color:var(--cyan)}
@@ -198,6 +208,11 @@ footer{margin-top:40px;color:var(--muted);font-size:13px;border-top:1px solid va
   </section>
 
   <div id="sections"></div>
+
+  <section id="changelog" aria-labelledby="h-changelog">
+    <h2 id="h-changelog"></h2>
+    <ol class="timeline changelog" id="changelog-list"></ol>
+  </section>
 
   <footer id="footer"></footer>
 </main>
