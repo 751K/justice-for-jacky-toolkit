@@ -170,15 +170,20 @@
 
     svg.addEventListener("pointerdown", (e) => {
       cancelAnimationFrame(raf);
-      drag = { x: e.clientX, y: e.clientY, r: rotRef.current.slice() };
+      // 注意：不在 pointerdown 时捕获指针。鼠标操作下 setPointerCapture 会把之后的 click 事件
+      // 改派到 svg，导致城市点上的 click 监听收不到（桌面点击无效）。改为真正开始拖动时再捕获。
+      drag = { x: e.clientX, y: e.clientY, r: rotRef.current.slice(), id: e.pointerId };
       moved = false;
-      try { svg.setPointerCapture(e.pointerId); } catch (_) {}
     });
     svg.addEventListener("pointermove", (e) => {
       if (!drag) return;
       const dx = e.clientX - drag.x;
       const dy = e.clientY - drag.y;
-      if (Math.abs(dx) + Math.abs(dy) > 4) moved = true;
+      if (!moved && Math.abs(dx) + Math.abs(dy) > 4) {
+        moved = true;
+        try { svg.setPointerCapture(drag.id); } catch (_) {}
+      }
+      if (!moved) return; // 阈值内的微小抖动：不旋转、不重绘，避免点击时圆点被重建
       const k = 0.35 / state.zoom;
       const r = [drag.r[0] - dx * k, Math.max(-80, Math.min(80, drag.r[1] + dy * k))];
       state.rot = r; rotRef.current = r; draw();

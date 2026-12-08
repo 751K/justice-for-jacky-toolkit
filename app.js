@@ -129,6 +129,24 @@
           html += "<h3>" + E(g.heading) + "</h3>" + propsHtml(g.props.map(([k, v]) => [k, E(v)])) + linksHtml(g.links);
         });
         if (s.note) html += '<p class="note">' + E(s.note) + "</p>";
+      } else if (s.type === "flyers") {
+        // compact flyer picker: one preview thumbnail + small language chips (PDF), tiny PNG links
+        const zh = s.flyers.find((f) => f.code === "zh") || s.flyers[0];
+        const pick =
+          '<div class="flyer-pick">' +
+            '<a class="flyer-thumb" href="' + esc(zh.pdf) + '" download aria-label="' + esc(tt(s.previewCaption)) + '">' +
+              '<img src="' + esc(zh.png) + '" alt="' + esc(tt(s.previewCaption)) + '" width="1075" height="1521" loading="lazy">' +
+              '<span class="thumb-cap">' + E(s.previewCaption) + "</span></a>" +
+            '<div class="flyer-langs">' +
+              '<p class="chips-label">' + E(s.langLabel) + "</p>" +
+              '<ul class="chips">' + s.flyers.map((f) =>
+                '<li><a href="' + esc(f.pdf) + '" download lang="' + esc(f.code) + '" aria-label="' + esc(f.name + " · PDF") + '">' + esc(f.name) + "</a></li>").join("") + "</ul>" +
+            "</div>" +
+          "</div>";
+        html += '<ol class="todo">' + s.items.map((it, idx) =>
+          "<li><h3>" + E(it.title) + "</h3><p>" + E(it.text) + "</p>" +
+          (idx === 0 ? (s.printNote ? '<p class="print-note">' + E(s.printNote) + "</p>" : "") + pick : "") +
+          linksHtml(it.links) + "</li>").join("") + "</ol>";
       } else if (s.type === "composite") {
         s.blocks.forEach((b) => { html += blockHtml(b); });
       }

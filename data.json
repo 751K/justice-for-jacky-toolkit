@@ -4300,6 +4300,147 @@
       ]
     },
     {
+      "id": "offline",
+      "type": "flyers",
+      "heading": {
+        "zh": "无法到场也能做的事",
+        "en": "Can’t attend? Here’s what you can do",
+        "ko": "참석하지 못해도 할 수 있는 일"
+      },
+      "intro": {
+        "zh": "不在现场，也可以用这几种方式表达声援。",
+        "en": "If you can’t be at an event, there are still simple ways to show your support.",
+        "ko": "행사에 갈 수 없어도 연대를 표현할 수 있는 간단한 방법이 있습니다."
+      },
+      "items": [
+        {
+          "title": {
+            "zh": "传单是最小成本的社会行动单位！",
+            "en": "A flyer is the lowest-cost unit of social action!",
+            "ko": "전단은 가장 적은 비용으로 할 수 있는 사회적 행동입니다!"
+          },
+          "text": {
+            "zh": "如果你无法到现场，或已经迫不及待想做点什么。选择你所在的国家语言，打印这张传单，贴在你每天会去的地方 — 学校，健身房，街头，厕所！Stop Asian hate, 让更多人看到就是它的意义。",
+            "en": "Can’t make it in person, or just can’t wait to do something? Pick the language of your country, print this flyer, and put it up in the places you go every day — school, the gym, the street, the restroom! Stop Asian hate: letting more people see it is the whole point.",
+            "ko": "현장에 갈 수 없거나, 벌써 뭐라도 하고 싶어 못 기다리겠다면? 사는 나라의 언어를 골라 이 전단을 인쇄하고, 매일 가는 곳에 붙여 주세요 — 학교, 헬스장, 거리, 화장실! Stop Asian hate, 더 많은 사람이 보게 하는 것, 그것이 바로 전단의 의미입니다."
+          }
+        },
+        {
+          "title": {
+            "zh": "转发本网站",
+            "en": "Share this site",
+            "ko": "이 사이트 공유하기"
+          },
+          "text": {
+            "zh": "把本网站发给朋友、社群或群聊，方便他们查到离自己最近的悼念和声援活动：https://hayami1-tech.github.io/justice-for-jacky-toolkit/",
+            "en": "Send this site to friends, communities or group chats so they can find vigils and gatherings near them: https://hayami1-tech.github.io/justice-for-jacky-toolkit/",
+            "ko": "친구, 커뮤니티, 단체 채팅방에 이 사이트를 공유하면 가까운 추모·연대 행사를 쉽게 찾을 수 있습니다: https://hayami1-tech.github.io/justice-for-jacky-toolkit/"
+          }
+        },
+        {
+          "title": {
+            "zh": "捐款支持家属",
+            "en": "Donate to the family",
+            "ko": "유족을 위해 기부하기"
+          },
+          "text": {
+            "zh": "可以通过家属的 GoFundMe 捐款，用于家属旅费、基本生活开支和后续照护（详见下方“如何支持”）。",
+            "en": "You can donate through the family’s GoFundMe, which covers the family’s travel, basic living expenses and ongoing care (see “How to support” below).",
+            "ko": "유족의 GoFundMe로 기부할 수 있으며, 유족의 여행 경비, 기본 생활비, 이후 돌봄에 쓰입니다(아래 “지원 방법” 참고)."
+          },
+          "links": [
+            {
+              "title": "Help LIANG jiecai's Family After the Brutal Brooklyn Subway",
+              "site": "GoFundMe",
+              "href": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
+            }
+          ]
+        }
+      ],
+      "pdfLabel": {
+        "zh": "PDF（打印用）",
+        "en": "PDF (for printing)",
+        "ko": "PDF(인쇄용)"
+      },
+      "flyers": [
+        {
+          "code": "zh",
+          "name": "中文",
+          "pdf": "flyers/flyer_zh.pdf",
+          "png": "flyers/flyer_zh.png"
+        },
+        {
+          "code": "en",
+          "name": "English",
+          "pdf": "flyers/flyer_en.pdf",
+          "png": "flyers/flyer_en.png"
+        },
+        {
+          "code": "ja",
+          "name": "日本語",
+          "pdf": "flyers/flyer_ja.pdf",
+          "png": "flyers/flyer_ja.png"
+        },
+        {
+          "code": "ko",
+          "name": "한국어",
+          "pdf": "flyers/flyer_ko.pdf",
+          "png": "flyers/flyer_ko.png"
+        },
+        {
+          "code": "de",
+          "name": "Deutsch",
+          "pdf": "flyers/flyer_de.pdf",
+          "png": "flyers/flyer_de.png"
+        },
+        {
+          "code": "es",
+          "name": "Español",
+          "pdf": "flyers/flyer_es.pdf",
+          "png": "flyers/flyer_es.png"
+        },
+        {
+          "code": "pt",
+          "name": "Português",
+          "pdf": "flyers/flyer_pt.pdf",
+          "png": "flyers/flyer_pt.png"
+        },
+        {
+          "code": "it",
+          "name": "Italiano",
+          "pdf": "flyers/flyer_it.pdf",
+          "png": "flyers/flyer_it.png"
+        },
+        {
+          "code": "nl",
+          "name": "Nederlands",
+          "pdf": "flyers/flyer_nl.pdf",
+          "png": "flyers/flyer_nl.png"
+        },
+        {
+          "code": "fr",
+          "name": "Français",
+          "pdf": "flyers/flyer_fr.pdf",
+          "png": "flyers/flyer_fr.png"
+        }
+      ],
+      "printNote": {
+        "zh": "传单用 A4 纸黑白打印即可，上面的二维码链接到本网站。",
+        "en": "The flyer can be printed in black and white on A4 paper; the QR code on it links to this site.",
+        "ko": "전단은 A4 용지에 흑백으로 인쇄하면 되며, 전단의 QR 코드는 이 사이트로 연결됩니다."
+      },
+      "previewCaption": {
+        "zh": "中文传单示意",
+        "en": "Chinese flyer preview",
+        "ko": "중국어 전단 미리보기"
+      },
+      "langLabel": {
+        "zh": "选择语言下载（PDF）：",
+        "en": "Choose a language to download (PDF):",
+        "ko": "언어를 선택해 다운로드(PDF):"
+      }
+    },
+    {
       "id": "instagram",
       "heading": {
         "zh": "Instagram 渠道（公开话题页）",
@@ -4539,6 +4680,16 @@
       "zh": "新增蒙特利尔：当地华人在筹备 12月12日悼念集会，地点时间未定。",
       "en": "Added Montreal: the local Chinese community is preparing a Dec 12 gathering; place and time TBD.",
       "ko": "몬트리올 추가: 현지 중국계가 12월 12일 모임을 준비 중, 장소·시간 미정."
+    },
+    {
+      "time": {
+        "zh": "2026-12-08 19:08（柏林时间）",
+        "en": "2026-12-08 19:08 (Berlin time)",
+        "ko": "2026-12-08 19:08(베를린 시간)"
+      },
+      "zh": "新增“无法到场也能做的事”栏目：可下载 10 种语言（中、英、日、韩、德、西、葡、意、荷、法）的 A4 传单，打印后张贴在线下；另附转发本网站和捐款支持的入口。",
+      "en": "Added a “Can’t attend? Here’s what you can do” section: A4 flyers to download in 10 languages (Chinese, English, Japanese, Korean, German, Spanish, Portuguese, Italian, Dutch, French) to print and put up offline, plus ways to share this site and donate.",
+      "ko": "“참석하지 못해도 할 수 있는 일” 섹션 추가: 10개 언어(중국어, 영어, 일본어, 한국어, 독일어, 스페인어, 포르투갈어, 이탈리아어, 네덜란드어, 프랑스어)의 A4 전단을 내려받아 인쇄해 오프라인에 붙일 수 있으며, 사이트 공유와 기부 안내도 함께 넣었습니다."
     },
     {
       "time": {
