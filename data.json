@@ -199,9 +199,9 @@
     }
   },
   "lastUpdated": {
-    "zh": "最后更新：2026年12月8日 18:15（柏林时间 CET）",
-    "en": "Last updated: Dec 8, 2026 18:15 (Berlin time, CET)",
-    "ko": "최종 업데이트: 2026년 12월 8일 18:15(베를린 시간 CET)"
+    "zh": "最后更新：2026年12月8日 19:10（柏林时间 CET）",
+    "en": "Last updated: Dec 8, 2026 19:10 (Berlin time, CET)",
+    "ko": "최종 업데이트: 2026년 12월 8일 19:10(베를린 시간 CET)"
   },
   "poster": "poster_v2.png",
   "posterAlt": {
@@ -1280,6 +1280,78 @@
           "title": "Bay Area memorial in Mountain View",
           "site": "ABC7 SF",
           "href": "https://abc7news.com/post/bay-area-memorial-mountain-view-honors-chef-jacky-liang-killed-brooklyn-new-york-city-subway-attack/20128665/"
+        }
+      ]
+    },
+    {
+      "id": "berkeley",
+      "name": {
+        "zh": "伯克利（加州大学）",
+        "en": "Berkeley (UC Berkeley)",
+        "ko": "버클리(UC 버클리)"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 37.87,
+      "lng": -122.26,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "“We are Jacky Liang” 校园悼念集会",
+            "en": "“We are Jacky Liang” campus gathering",
+            "ko": "“We are Jacky Liang” 캠퍼스 추모 모임"
+          },
+          "date": {
+            "zh": "12月10日（四）",
+            "en": "Thu, Dec 10",
+            "ko": "12월 10일(목)"
+          },
+          "time": {
+            "zh": "17:30（PT）",
+            "en": "17:30 (PT)",
+            "ko": "17:30(PT)"
+          },
+          "venue": {
+            "zh": "加州大学伯克利分校 Sather Gate",
+            "en": "Sather Gate, UC Berkeley",
+            "ko": "UC 버클리 Sather Gate"
+          },
+          "org": {
+            "zh": "未知（X 公开帖子中的海报）",
+            "en": "Unknown (poster in a public X post)",
+            "ko": "알 수 없음(X 공개 게시물의 포스터)"
+          },
+          "join": {
+            "zh": "现场参加",
+            "en": "Attend in person",
+            "ko": "현장 참석"
+          },
+          "kind": "upcoming",
+          "note": {
+            "zh": "目前只有一条公开帖子，以后续通知为准",
+            "en": "Only one public post so far; check for later notices",
+            "ko": "현재 공개 게시물 하나뿐이므로 추가 공지를 확인하세요"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Sather Gate 集会海报（12/10 17:30）",
+            "en": "Sather Gate gathering poster (12/10 17:30)",
+            "ko": "Sather Gate 모임 포스터(12/10 17:30)"
+          },
+          "site": {
+            "zh": "X 公开帖子",
+            "en": "Public X post",
+            "ko": "X 공개 게시물"
+          },
+          "href": "https://x.com/FIC_HK/status/2130360054759244010"
         }
       ]
     },
@@ -2448,6 +2520,69 @@
       ]
     },
     {
+      "id": "montreal",
+      "name": {
+        "zh": "蒙特利尔",
+        "en": "Montreal",
+        "ko": "몬트리올"
+      },
+      "country": {
+        "zh": "加拿大",
+        "en": "Canada",
+        "ko": "캐나다"
+      },
+      "region": "na",
+      "lat": 45.5,
+      "lng": -73.57,
+      "kind": "prep",
+      "events": [
+        {
+          "title": {
+            "zh": "12月12日悼念集会（筹备中）",
+            "en": "Dec 12 memorial gathering (in preparation)",
+            "ko": "12월 12일 추모 모임(준비 중)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "未定",
+            "en": "TBD",
+            "ko": "미정"
+          },
+          "venue": {
+            "zh": "未定（候选：唐人街中山公园、市政厅、Guy 站白求恩像）",
+            "en": "TBD (options: Sun Yat-sen Park in Chinatown, City Hall, the Bethune statue at Guy station)",
+            "ko": "미정(후보: 차이나타운 쑨원 공원, 시청, Guy역 베순 동상)"
+          },
+          "org": {
+            "zh": "当地华人社区在筹备",
+            "en": "Local Chinese community is organizing",
+            "ko": "현지 중국계 커뮤니티가 준비 중"
+          },
+          "join": {
+            "zh": "关注当地中文媒体后续通知",
+            "en": "Watch local Chinese-language media for updates",
+            "ko": "현지 중국어 매체의 후속 공지 확인"
+          },
+          "kind": "prep"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "蒙城华人网：蒙特利尔华人筹备12月12日集会",
+            "en": "Sinoquebec: Montreal Chinese community preparing a Dec 12 gathering",
+            "ko": "Sinoquebec: 몬트리올 중국계, 12월 12일 모임 준비"
+          },
+          "site": "Sinoquebec",
+          "href": "https://www.sinoquebec.com/article-210804-1.html"
+        }
+      ]
+    },
+    {
       "id": "london",
       "name": {
         "zh": "伦敦",
@@ -2900,10 +3035,48 @@
         "ko": "독일"
       },
       "region": "eu",
-      "lat": 49.4,
-      "lng": 8.69,
-      "kind": "talk",
+      "lat": 49.4093,
+      "lng": 8.6936,
+      "kind": "upcoming",
       "events": [
+        {
+          "title": {
+            "zh": "海德堡悼念点",
+            "en": "Heidelberg memorial point",
+            "ko": "하이델베르크 추모 공간"
+          },
+          "date": {
+            "zh": "2026年12月9日（三）–12月16日（三）",
+            "en": "Wed, Dec 9 – Wed, Dec 16, 2026",
+            "ko": "2026년 12월 9일(수)–12월 16일(수)"
+          },
+          "time": {
+            "zh": "12月9日 09:00 开放，持续约一周至 12月16日",
+            "en": "Opens 09:00 on Dec 9 and runs for about a week, until Dec 16",
+            "ko": "12월 9일 09:00 개방, 약 일주일간 12월 16일까지 지속"
+          },
+          "venue": {
+            "zh": "俾斯麦广场旁边的喷泉（Brunnen am Bismarckplatz），Heidelberg",
+            "en": "The fountain next to Bismarckplatz (Brunnen am Bismarckplatz), Heidelberg",
+            "ko": "비스마르크 광장 옆 분수(Brunnen am Bismarckplatz), 하이델베르크"
+          },
+          "org": {
+            "zh": "未知（Threads 公开帖子）",
+            "en": "Unknown (public Threads post)",
+            "ko": "알 수 없음(Threads 공개 게시물)"
+          },
+          "join": {
+            "zh": "欢迎前来献花、献蜡烛和现场留言",
+            "en": "You are welcome to bring flowers and candles and leave messages on site",
+            "ko": "꽃과 촛불을 놓고 현장에서 메시지를 남기는 것을 환영합니다"
+          },
+          "kind": "upcoming",
+          "note": {
+            "zh": "悼念点已正式获批（已确认）。周六 12月12日可能会视情况在现场举行集会；该集会已获授权，但是否举行尚未决定。",
+            "en": "The memorial point has been officially approved (confirmed). On Saturday, Dec 12, an on-site gathering may be held there depending on circumstances; it has official authorization, but whether it will happen is not yet decided.",
+            "ko": "추모 공간은 정식으로 승인되었습니다(확인됨). 토요일 12월 12일에는 상황에 따라 현장에서 집회가 열릴 수 있으며, 이미 공식 허가를 받았지만 개최 여부는 아직 결정되지 않았습니다."
+          }
+        },
         {
           "title": {
             "zh": "网友表示在策划活动",
@@ -2944,6 +3117,19 @@
         }
       ],
       "sources": [
+        {
+          "title": {
+            "zh": "海德堡悼念点公告（12月9日–16日，俾斯麦广场旁喷泉）",
+            "en": "Announcement of the Heidelberg memorial point (Dec 9–16, fountain next to Bismarckplatz)",
+            "ko": "하이델베르크 추모 공간 공지(12월 9–16일, 비스마르크 광장 옆 분수)"
+          },
+          "site": {
+            "zh": "Threads 公开帖子",
+            "en": "Public Threads post",
+            "ko": "Threads 공개 게시물"
+          },
+          "href": "https://www.threads.com/@leelungkai"
+        },
         {
           "title": {
             "zh": "伦敦游行帖子（留言区提到海德堡）",
@@ -4291,9 +4477,9 @@
       "type": "bullets",
       "items": [
         {
-          "zh": "欧洲陆地（巴黎、柏林、海德堡）：有人在筹备或讨论，但截至 12月8日 都没有公布日期和地点。鹿特丹只有人表示有兴趣，法兰克福只有人询问；海牙、乌得勒支没有找到活动。",
-          "en": "Continental Europe (Paris, Berlin, Heidelberg): people are preparing or discussing, but as of Dec 8 no date or place is published. In Rotterdam someone only expressed interest, in Frankfurt someone only asked; no events were found in The Hague or Utrecht.",
-          "ko": "유럽 대륙(파리, 베를린, 하이델베르크): 준비·논의는 있지만 12월 8일 현재 날짜와 장소는 공개되지 않았습니다. 로테르담은 관심 표명, 프랑크푸르트는 문의뿐이고 헤이그, 위트레흐트에서는 행사를 찾지 못했습니다."
+          "zh": "欧洲陆地：巴黎、柏林有人在筹备或讨论，但截至 12月8日 都没有公布日期和地点。海德堡：悼念点 12月9日–16日 在俾斯麦广场旁喷泉开放（已确认），周六 12月12日是否就地集会尚未决定。鹿特丹只有人表示有兴趣，法兰克福只有人询问；海牙、乌得勒支没有找到活动。",
+          "en": "Continental Europe: in Paris and Berlin people are preparing or discussing, but as of Dec 8 no date or place is published. Heidelberg: a memorial point is open Dec 9–16 at the fountain next to Bismarckplatz (confirmed); whether an on-site gathering takes place on Saturday, Dec 12 is not yet decided. In Rotterdam someone only expressed interest, in Frankfurt someone only asked; no events were found in The Hague or Utrecht.",
+          "ko": "유럽 대륙: 파리, 베를린에서는 준비·논의가 있지만 12월 8일 현재 날짜와 장소는 공개되지 않았습니다. 하이델베르크: 비스마르크 광장 옆 분수에서 12월 9–16일 추모 공간이 운영됩니다(확인됨). 토요일 12월 12일 현장 집회 개최 여부는 아직 결정되지 않았습니다. 로테르담은 관심 표명, 프랑크푸르트는 문의뿐이고 헤이그, 위트레흐트에서는 행사를 찾지 못했습니다."
         },
         {
           "zh": "日本：未找到任何集会，相关讨论只出现在 X 上。",
@@ -4334,6 +4520,36 @@
     "ko": "업데이트 기록"
   },
   "changelog": [
+    {
+      "time": {
+        "zh": "2026-12-08 19:10（柏林时间）",
+        "en": "2026-12-08 19:10 (Berlin time)",
+        "ko": "2026-12-08 19:10(베를린 시간)"
+      },
+      "zh": "新增伯克利：12月10日（四）17:30 加州大学伯克利分校 Sather Gate 悼念集会。",
+      "en": "Added Berkeley: gathering at Sather Gate, UC Berkeley, Thu Dec 10, 17:30.",
+      "ko": "버클리 추가: 12월 10일(목) 17:30 UC 버클리 Sather Gate 추모 모임."
+    },
+    {
+      "time": {
+        "zh": "2026-12-08 19:10（柏林时间）",
+        "en": "2026-12-08 19:10 (Berlin time)",
+        "ko": "2026-12-08 19:10(베를린 시간)"
+      },
+      "zh": "新增蒙特利尔：当地华人在筹备 12月12日悼念集会，地点时间未定。",
+      "en": "Added Montreal: the local Chinese community is preparing a Dec 12 gathering; place and time TBD.",
+      "ko": "몬트리올 추가: 현지 중국계가 12월 12일 모임을 준비 중, 장소·시간 미정."
+    },
+    {
+      "time": {
+        "zh": "2026-12-08 18:59（柏林时间）",
+        "en": "2026-12-08 18:59 (Berlin time)",
+        "ko": "2026-12-08 18:59(베를린 시간)"
+      },
+      "zh": "新增海德堡悼念点：12月9日 09:00 开放，持续约一周至 12月16日，地点为俾斯麦广场旁喷泉（Brunnen am Bismarckplatz）；悼念点已正式获批，标为已确认。周六 12月12日是否就地集会尚未决定。",
+      "en": "Added the Heidelberg memorial point: opens 09:00 on Dec 9 and runs for about a week, until Dec 16, at the fountain next to Bismarckplatz (Brunnen am Bismarckplatz). The memorial point has been officially approved and is listed as confirmed. Whether an on-site gathering takes place on Saturday, Dec 12 is not yet decided.",
+      "ko": "하이델베르크 추모 공간 추가: 12월 9일 09:00 개방, 약 일주일간 12월 16일까지 비스마르크 광장 옆 분수(Brunnen am Bismarckplatz)에서 운영. 추모 공간은 정식 승인되어 확인됨으로 표시했습니다. 토요일 12월 12일 현장 집회 개최 여부는 아직 결정되지 않았습니다."
+    },
     {
       "time": {
         "zh": "2026-12-08 18:15（柏林时间）",
