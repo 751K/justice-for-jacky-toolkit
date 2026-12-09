@@ -199,9 +199,9 @@
     }
   },
   "lastUpdated": {
-    "zh": "最后更新：2026年12月8日 19:10（柏林时间 CET）",
-    "en": "Last updated: Dec 8, 2026 19:10 (Berlin time, CET)",
-    "ko": "최종 업데이트: 2026년 12월 8일 19:10(베를린 시간 CET)"
+    "zh": "最后更新：2026年12月9日 07:30（柏林时间 CET）",
+    "en": "Last updated: Dec 9, 2026 07:30 (Berlin time, CET)",
+    "ko": "최종 업데이트: 2026년 12월 9일 07:30(베를린 시간 CET)"
   },
   "poster": "poster_v2.png",
   "posterAlt": {
@@ -526,26 +526,26 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "未知",
-            "en": "Unknown",
-            "ko": "알 수 없음"
+            "zh": "未知（主办方帖子未写时间）",
+            "en": "Unknown (not stated in the organizer's post)",
+            "ko": "알 수 없음(주최 측 게시물에 시간 없음)"
           },
           "venue": {
-            "zh": "未知（UCA 海报列出该城市，具体地点由当地主办方另行公布）",
-            "en": "Unknown (the UCA poster lists this city; the local organizer will announce the venue)",
-            "ko": "알 수 없음(UCA 포스터에 도시만 표기, 장소는 지역 주최 측이 별도 공지)"
+            "zh": "曼哈顿市政厅外",
+            "en": "Outside Manhattan City Hall",
+            "ko": "맨해튼 시청 앞"
           },
           "org": {
-            "zh": "美国华人联盟 UCA 发起，当地主办方未知",
-            "en": "Initiated by the United Chinese Americans (UCA); local organizer unknown",
-            "ko": "미국화인연맹 UCA 주도, 지역 주최 측은 알 수 없음"
+            "zh": "当地华人社区（UCA 发起的 National Jacky Liang Day）",
+            "en": "Local Chinese community (UCA's National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(UCA의 National Jacky Liang Day)"
           },
           "join": {
-            "zh": "UCA：info@ucausa.org · 电话 304-362-9935（海报所列）",
-            "en": "UCA: info@ucausa.org · tel. 304-362-9935 (as listed on the poster)",
-            "ko": "UCA: info@ucausa.org · 전화 304-362-9935(포스터 기재)"
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
           },
-          "kind": "tbd",
+          "kind": "upcoming",
           "note": {
             "zh": "一位韩裔社区人士在 X 上表示愿意 12/12 到纽约集会发言",
             "en": "A Korean American community figure said on X that he is willing to speak at the New York rally on 12/12",
@@ -644,6 +644,32 @@
             "ko": "싱타오일보"
           },
           "href": "https://www.singtaousa.com/2026/12/08/news/usa/nationwide-gatherings-jacky-liang/"
+        },
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        },
+        {
+          "title": {
+            "zh": "12/12 纽约站：曼哈顿市政厅外和平集会",
+            "en": "12/12 New York: peaceful rally outside Manhattan City Hall",
+            "ko": "12/12 뉴욕: 맨해튼 시청 앞 평화 집회"
+          },
+          "site": {
+            "zh": "X 原帖",
+            "en": "X post",
+            "ko": "X 원문"
+          },
+          "href": "https://x.com/lucia456654/status/2130529236326940906"
         }
       ]
     },
@@ -733,7 +759,12 @@
             "en": "UCA: info@ucausa.org · tel. 304-362-9935 (as listed on the poster)",
             "ko": "UCA: info@ucausa.org · 전화 304-362-9935(포스터 기재)"
           },
-          "kind": "tbd"
+          "kind": "tbd",
+          "note": {
+            "zh": "新泽西已公布的地点见地图上的 Princeton 和 Livingston · Millburn",
+            "en": "For announced New Jersey venues, see Princeton and Livingston · Millburn on the map",
+            "ko": "공개된 뉴저지 장소는 지도의 프린스턴, 리빙스턴·밀번 참조"
+          }
         }
       ],
       "sources": [
@@ -950,7 +981,12 @@
             "en": "Attend in person; sharing is welcome",
             "ko": "현장 참석, 공유 환영"
           },
-          "kind": "upcoming"
+          "kind": "upcoming",
+          "note": {
+            "zh": "网友私信的宣传写的是 17:00–18:00，新闻报道写 17:00–18:30；同日中午 Raleigh 州府另有一场和平纪念集会。",
+            "en": "A flyer shared by DM says 17:00–18:00, while the news report says 17:00–18:30. There is also a peaceful memorial rally at the State Capitol in Raleigh at midday the same day.",
+            "ko": "DM으로 받은 홍보물에는 17:00–18:00, 뉴스 보도에는 17:00–18:30으로 되어 있습니다. 같은 날 정오에 롤리 주 의사당에서 평화 추모 집회도 열립니다."
+          }
         }
       ],
       "sources": [
@@ -966,6 +1002,85 @@
             "ko": "North America Post"
           },
           "href": "https://beimeifabu.com/north-carolina-elected-officials-to-co-host-a-candlelight-memorial-for-liang-jiecai-this-saturday/"
+        },
+        {
+          "title": {
+            "zh": "北卡三角区本周六两场追思声援活动（网友私信提供）",
+            "en": "Two memorial events in the NC Triangle this Saturday (shared by a reader via DM)",
+            "ko": "이번 주 토요일 노스캐롤라이나 트라이앵글 지역 추모 행사 2건(독자 DM 제보)"
+          },
+          "site": {
+            "zh": "网友提供（Instagram 评论/私信）",
+            "en": "Shared by readers (Instagram comment/DM)",
+            "ko": "독자 제보(Instagram 댓글/DM)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "raleigh",
+      "name": {
+        "zh": "北卡 Raleigh",
+        "en": "Raleigh, North Carolina",
+        "ko": "노스캐롤라이나 롤리"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 35.7804,
+      "lng": -78.6391,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "州府和平纪念集会",
+            "en": "Peaceful memorial rally at the State Capitol",
+            "ko": "주 의사당 평화 추모 집회"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "13:00–14:00（ET，暂定）",
+            "en": "13:00–14:00 (ET, tentative)",
+            "ko": "13:00–14:00(ET, 잠정)"
+          },
+          "venue": "NC State Capitol, Raleigh",
+          "org": {
+            "zh": "北卡三角区华人社区",
+            "en": "Chinese community in the NC Triangle",
+            "ko": "노스캐롤라이나 트라이앵글 지역 중국계 커뮤니티"
+          },
+          "join": {
+            "zh": "现场参加：和平集会、纪念仪式、理性发声；当天傍晚可接着去 Cary 烛光追思会",
+            "en": "Attend in person: peaceful rally, memorial ceremony, speaking up calmly; you can continue to the Cary candlelight vigil that evening",
+            "ko": "현장 참석: 평화 집회, 추모식, 이성적 발언; 저녁에 캐리 촛불 추모회로 이어서 참석 가능"
+          },
+          "kind": "upcoming",
+          "note": {
+            "zh": "时间为暂定",
+            "en": "Time is tentative",
+            "ko": "시간은 잠정"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "北卡三角区本周六两场追思声援活动（网友私信提供）",
+            "en": "Two memorial events in the NC Triangle this Saturday (shared by a reader via DM)",
+            "ko": "이번 주 토요일 노스캐롤라이나 트라이앵글 지역 추모 행사 2건(독자 DM 제보)"
+          },
+          "site": {
+            "zh": "网友提供（Instagram 评论/私信）",
+            "en": "Shared by readers (Instagram comment/DM)",
+            "ko": "독자 제보(Instagram 댓글/DM)"
+          }
         }
       ]
     },
@@ -1095,9 +1210,9 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "未知（通告未列开始时间）",
-            "en": "Unknown (start time not listed in the notice)",
-            "ko": "알 수 없음(공지에 시작 시간 없음)"
+            "zh": "10:00（PT）",
+            "en": "10:00 (PT)",
+            "ko": "10:00(PT)"
           },
           "venue": {
             "zh": "驻美中华总会馆，843 Stockton St（华埠）",
@@ -1178,6 +1293,19 @@
           "title": "San Francisco honors NYC subway attack victim",
           "site": "SF Chronicle",
           "href": "https://www.sfchronicle.com/sf/article/san-francisco-mourns-nyc-subway-attack-victim-22566564.php"
+        },
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
         }
       ]
     },
@@ -1238,6 +1366,72 @@
         },
         {
           "title": {
+            "zh": "库比蒂诺悼念集会",
+            "en": "Cupertino memorial gathering",
+            "ko": "쿠퍼티노 추모 모임"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "10:00（PT）",
+            "en": "10:00 (PT)",
+            "ko": "10:00(PT)"
+          },
+          "venue": {
+            "zh": "库比蒂诺图书馆，10800 Torre Ave",
+            "en": "Cupertino Library, 10800 Torre Ave",
+            "ko": "쿠퍼티노 도서관, 10800 Torre Ave"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        },
+        {
+          "title": {
+            "zh": "圣何塞悼念集会",
+            "en": "San Jose memorial gathering",
+            "ko": "새너제이 추모 모임"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "12:00（PT）",
+            "en": "12:00 (PT)",
+            "ko": "12:00(PT)"
+          },
+          "venue": {
+            "zh": "圣何塞市政厅，200 E Santa Clara St",
+            "en": "San Jose City Hall, 200 E Santa Clara St",
+            "ko": "새너제이 시청, 200 E Santa Clara St"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        },
+        {
+          "title": {
             "zh": "Mountain View 街头小型纪念点",
             "en": "Small street memorial in Mountain View",
             "ko": "마운틴뷰 거리의 작은 추모 공간"
@@ -1280,6 +1474,19 @@
           "title": "Bay Area memorial in Mountain View",
           "site": "ABC7 SF",
           "href": "https://abc7news.com/post/bay-area-memorial-mountain-view-honors-chef-jacky-liang-killed-brooklyn-new-york-city-subway-attack/20128665/"
+        },
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
         }
       ]
     },
@@ -1370,7 +1577,7 @@
       "region": "na",
       "lat": 34.06,
       "lng": -118.12,
-      "kind": "held",
+      "kind": "upcoming",
       "events": [
         {
           "title": {
@@ -1422,14 +1629,14 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "未知",
-            "en": "Unknown",
-            "ko": "알 수 없음"
+            "zh": "11:00（PT）",
+            "en": "11:00 (PT)",
+            "ko": "11:00(PT)"
           },
           "venue": {
-            "zh": "未知（UCA 海报列出该城市，具体地点由当地主办方另行公布）",
-            "en": "Unknown (the UCA poster lists this city; the local organizer will announce the venue)",
-            "ko": "알 수 없음(UCA 포스터에 도시만 표기, 장소는 지역 주최 측이 별도 공지)"
+            "zh": "洛杉矶市政厅广场，200 N Spring St",
+            "en": "Los Angeles City Hall plaza, 200 N Spring St",
+            "ko": "로스앤젤레스 시청 광장, 200 N Spring St"
           },
           "org": {
             "zh": "美国华人联盟 UCA 发起，当地主办方未知",
@@ -1437,11 +1644,11 @@
             "ko": "미국화인연맹 UCA 주도, 지역 주최 측은 알 수 없음"
           },
           "join": {
-            "zh": "UCA：info@ucausa.org · 电话 304-362-9935（海报所列）",
-            "en": "UCA: info@ucausa.org · tel. 304-362-9935 (as listed on the poster)",
-            "ko": "UCA: info@ucausa.org · 전화 304-362-9935(포스터 기재)"
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
           },
-          "kind": "tbd"
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -1483,6 +1690,19 @@
             "ko": "X · UCA 공식 계정"
           },
           "href": "https://x.com/ucasocial/status/2130011776079282238"
+        },
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
         }
       ]
     },
@@ -1573,7 +1793,7 @@
       "region": "na",
       "lat": 29.76,
       "lng": -95.37,
-      "kind": "tbd",
+      "kind": "upcoming",
       "events": [
         {
           "title": "United Against Hate · In Memory of Jacky Liang",
@@ -1583,14 +1803,14 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "未知（海报写 TBD）",
-            "en": "Unknown (poster says TBD)",
-            "ko": "알 수 없음(포스터에 TBD)"
+            "zh": "13:00–16:00（CT）",
+            "en": "13:00–16:00 (CT)",
+            "ko": "13:00–16:00(CT)"
           },
           "venue": {
-            "zh": "大休斯敦地区，地点待定",
-            "en": "Greater Houston area, venue TBD",
-            "ko": "휴스턴 광역권, 장소 미정"
+            "zh": "The Galleria 附近，Post Oak Blvd 与 Westheimer Rd 交叉口",
+            "en": "Near The Galleria, Post Oak Blvd & Westheimer Rd",
+            "ko": "The Galleria 인근, Post Oak Blvd & Westheimer Rd"
           },
           "org": {
             "zh": "未知；发帖人称已有 300 多人表示有意参加",
@@ -1598,11 +1818,11 @@
             "ko": "알 수 없음; 게시자는 300명 넘게 참석 의사를 밝혔다고 함"
           },
           "join": {
-            "zh": "在 X 原帖下私信发帖人，加入 Facebook 群",
-            "en": "Message the poster under the X post to join the Facebook group",
-            "ko": "X 원문 게시자에게 메시지를 보내 Facebook 그룹 가입"
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
           },
-          "kind": "tbd"
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -1631,6 +1851,19 @@
             "ko": "X · UCA 공식 계정"
           },
           "href": "https://x.com/ucasocial/status/2130011776079282238"
+        },
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
         }
       ]
     },
@@ -1649,7 +1882,7 @@
       "region": "na",
       "lat": 39.95,
       "lng": -75.16,
-      "kind": "tbd",
+      "kind": "upcoming",
       "events": [
         {
           "title": {
@@ -1663,14 +1896,14 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "未知",
-            "en": "Unknown",
-            "ko": "알 수 없음"
+            "zh": "12:00–15:00（ET）",
+            "en": "12:00–15:00 (ET)",
+            "ko": "12:00–15:00(ET)"
           },
           "venue": {
-            "zh": "未知（UCA 海报列出该城市，具体地点由当地主办方另行公布）",
-            "en": "Unknown (the UCA poster lists this city; the local organizer will announce the venue)",
-            "ko": "알 수 없음(UCA 포스터에 도시만 표기, 장소는 지역 주최 측이 별도 공지)"
+            "zh": "华埠牌楼，10th St & Arch St",
+            "en": "Chinatown Friendship Gate, 10th St & Arch St",
+            "ko": "차이나타운 패루, 10th St & Arch St"
           },
           "org": {
             "zh": "美国华人联盟 UCA 发起，当地主办方未知",
@@ -1678,11 +1911,11 @@
             "ko": "미국화인연맹 UCA 주도, 지역 주최 측은 알 수 없음"
           },
           "join": {
-            "zh": "UCA：info@ucausa.org · 电话 304-362-9935（海报所列）",
-            "en": "UCA: info@ucausa.org · tel. 304-362-9935 (as listed on the poster)",
-            "ko": "UCA: info@ucausa.org · 전화 304-362-9935(포스터 기재)"
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
           },
-          "kind": "tbd"
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -1707,6 +1940,19 @@
           },
           "site": "GSM",
           "href": "https://gsmglobalnews.com/article/d20261207-liangrally1212.html"
+        },
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
         }
       ]
     },
@@ -1801,7 +2047,7 @@
       "region": "na",
       "lat": 32.78,
       "lng": -96.8,
-      "kind": "tbd",
+      "kind": "upcoming",
       "events": [
         {
           "title": {
@@ -1815,14 +2061,14 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "未知",
-            "en": "Unknown",
-            "ko": "알 수 없음"
+            "zh": "14:00–15:00（CT）",
+            "en": "14:00–15:00 (CT)",
+            "ko": "14:00–15:00(CT)"
           },
           "venue": {
-            "zh": "未知（UCA 海报列出该城市，具体地点由当地主办方另行公布）",
-            "en": "Unknown (the UCA poster lists this city; the local organizer will announce the venue)",
-            "ko": "알 수 없음(UCA 포스터에 도시만 표기, 장소는 지역 주최 측이 별도 공지)"
+            "zh": "Plano：Z Tao Marketplace Plaza，2049 Coit Rd, Unit 300, Plano, TX 75075",
+            "en": "Plano: Z Tao Marketplace Plaza, 2049 Coit Rd, Unit 300, Plano, TX 75075",
+            "ko": "플레이노: Z Tao Marketplace Plaza, 2049 Coit Rd, Unit 300, Plano, TX 75075"
           },
           "org": {
             "zh": "美国华人联盟 UCA 发起，当地主办方未知",
@@ -1830,11 +2076,11 @@
             "ko": "미국화인연맹 UCA 주도, 지역 주최 측은 알 수 없음"
           },
           "join": {
-            "zh": "UCA：info@ucausa.org · 电话 304-362-9935（海报所列）",
-            "en": "UCA: info@ucausa.org · tel. 304-362-9935 (as listed on the poster)",
-            "ko": "UCA: info@ucausa.org · 전화 304-362-9935(포스터 기재)"
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
           },
-          "kind": "tbd"
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -1859,6 +2105,19 @@
           },
           "site": "GSM",
           "href": "https://gsmglobalnews.com/article/d20261207-liangrally1212.html"
+        },
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
         }
       ]
     },
@@ -1877,7 +2136,7 @@
       "region": "na",
       "lat": 30.27,
       "lng": -97.74,
-      "kind": "tbd",
+      "kind": "upcoming",
       "events": [
         {
           "title": {
@@ -1891,14 +2150,14 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "未知",
-            "en": "Unknown",
-            "ko": "알 수 없음"
+            "zh": "未公布",
+            "en": "Not announced",
+            "ko": "미공개"
           },
           "venue": {
-            "zh": "未知（UCA 海报列出该城市，具体地点由当地主办方另行公布）",
-            "en": "Unknown (the UCA poster lists this city; the local organizer will announce the venue)",
-            "ko": "알 수 없음(UCA 포스터에 도시만 표기, 장소는 지역 주최 측이 별도 공지)"
+            "zh": "Wooldridge Square，900 Guadalupe St, Austin, TX",
+            "en": "Wooldridge Square, 900 Guadalupe St, Austin, TX",
+            "ko": "Wooldridge Square, 900 Guadalupe St, Austin, TX"
           },
           "org": {
             "zh": "美国华人联盟 UCA 发起，当地主办方未知",
@@ -1906,11 +2165,11 @@
             "ko": "미국화인연맹 UCA 주도, 지역 주최 측은 알 수 없음"
           },
           "join": {
-            "zh": "UCA：info@ucausa.org · 电话 304-362-9935（海报所列）",
-            "en": "UCA: info@ucausa.org · tel. 304-362-9935 (as listed on the poster)",
-            "ko": "UCA: info@ucausa.org · 전화 304-362-9935(포스터 기재)"
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
           },
-          "kind": "tbd",
+          "kind": "upcoming",
           "note": {
             "zh": "仅见于 UCA 更新版海报",
             "en": "Only on the updated UCA poster",
@@ -1940,6 +2199,19 @@
           },
           "site": "GSM",
           "href": "https://gsmglobalnews.com/article/d20261207-liangrally1212.html"
+        },
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
         }
       ]
     },
@@ -1958,7 +2230,7 @@
       "region": "na",
       "lat": 32.72,
       "lng": -117.16,
-      "kind": "tbd",
+      "kind": "upcoming",
       "events": [
         {
           "title": {
@@ -1972,14 +2244,14 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "未知",
-            "en": "Unknown",
-            "ko": "알 수 없음"
+            "zh": "11:00（PT）",
+            "en": "11:00 (PT)",
+            "ko": "11:00(PT)"
           },
           "venue": {
-            "zh": "未知（UCA 海报列出该城市，具体地点由当地主办方另行公布）",
-            "en": "Unknown (the UCA poster lists this city; the local organizer will announce the venue)",
-            "ko": "알 수 없음(UCA 포스터에 도시만 표기, 장소는 지역 주최 측이 별도 공지)"
+            "zh": "San Diego Waterfront Park，1600 Pacific Hwy",
+            "en": "San Diego Waterfront Park, 1600 Pacific Hwy",
+            "ko": "San Diego Waterfront Park, 1600 Pacific Hwy"
           },
           "org": {
             "zh": "美国华人联盟 UCA 发起，当地主办方未知",
@@ -1987,11 +2259,11 @@
             "ko": "미국화인연맹 UCA 주도, 지역 주최 측은 알 수 없음"
           },
           "join": {
-            "zh": "UCA：info@ucausa.org · 电话 304-362-9935（海报所列）",
-            "en": "UCA: info@ucausa.org · tel. 304-362-9935 (as listed on the poster)",
-            "ko": "UCA: info@ucausa.org · 전화 304-362-9935(포스터 기재)"
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
           },
-          "kind": "tbd"
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -2016,6 +2288,19 @@
           },
           "site": "GSM",
           "href": "https://gsmglobalnews.com/article/d20261207-liangrally1212.html"
+        },
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
         }
       ]
     },
@@ -2267,7 +2552,7 @@
       "region": "na",
       "lat": 41.66,
       "lng": -91.53,
-      "kind": "tbd",
+      "kind": "upcoming",
       "events": [
         {
           "title": {
@@ -2281,14 +2566,14 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "未知",
-            "en": "Unknown",
-            "ko": "알 수 없음"
+            "zh": "未公布",
+            "en": "Not announced",
+            "ko": "미공개"
           },
           "venue": {
-            "zh": "未知（UCA 海报列出该城市，具体地点由当地主办方另行公布）",
-            "en": "Unknown (the UCA poster lists this city; the local organizer will announce the venue)",
-            "ko": "알 수 없음(UCA 포스터에 도시만 표기, 장소는 지역 주최 측이 별도 공지)"
+            "zh": "Ped Mall，Downtown Iowa City",
+            "en": "Ped Mall, Downtown Iowa City",
+            "ko": "Ped Mall, 아이오와시티 다운타운"
           },
           "org": {
             "zh": "美国华人联盟 UCA 发起，当地主办方未知",
@@ -2296,11 +2581,11 @@
             "ko": "미국화인연맹 UCA 주도, 지역 주최 측은 알 수 없음"
           },
           "join": {
-            "zh": "UCA：info@ucausa.org · 电话 304-362-9935（海报所列）",
-            "en": "UCA: info@ucausa.org · tel. 304-362-9935 (as listed on the poster)",
-            "ko": "UCA: info@ucausa.org · 전화 304-362-9935(포스터 기재)"
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
           },
-          "kind": "tbd",
+          "kind": "upcoming",
           "note": {
             "zh": "仅见于 UCA 更新版海报",
             "en": "Only on the updated UCA poster",
@@ -2330,6 +2615,19 @@
           },
           "site": "GSM",
           "href": "https://gsmglobalnews.com/article/d20261207-liangrally1212.html"
+        },
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
         }
       ]
     },
@@ -2534,13 +2832,13 @@
       "region": "na",
       "lat": 45.5,
       "lng": -73.57,
-      "kind": "prep",
+      "kind": "upcoming",
       "events": [
         {
           "title": {
-            "zh": "12月12日悼念集会（筹备中）",
-            "en": "Dec 12 memorial gathering (in preparation)",
-            "ko": "12월 12일 추모 모임(준비 중)"
+            "zh": "12月12日悼念集会",
+            "en": "Dec 12 memorial gathering",
+            "ko": "12월 12일 추모 모임"
           },
           "date": {
             "zh": "12月12日（六）",
@@ -2548,14 +2846,14 @@
             "ko": "12월 12일(토)"
           },
           "time": {
-            "zh": "未定",
-            "en": "TBD",
-            "ko": "미정"
+            "zh": "13:00（ET）",
+            "en": "13:00 (ET)",
+            "ko": "13:00(ET)"
           },
           "venue": {
-            "zh": "未定（候选：唐人街中山公园、市政厅、Guy 站白求恩像）",
-            "en": "TBD (options: Sun Yat-sen Park in Chinatown, City Hall, the Bethune statue at Guy station)",
-            "ko": "미정(후보: 차이나타운 쑨원 공원, 시청, Guy역 베순 동상)"
+            "zh": "Norman Bethune Plaza（Guy-Concordia 站旁白求恩雕像下）",
+            "en": "Norman Bethune Plaza (Bethune statue by Guy-Concordia station)",
+            "ko": "Norman Bethune Plaza(Guy-Concordia역 옆 베순 동상)"
           },
           "org": {
             "zh": "当地华人社区在筹备",
@@ -2563,11 +2861,11 @@
             "ko": "현지 중국계 커뮤니티가 준비 중"
           },
           "join": {
-            "zh": "关注当地中文媒体后续通知",
-            "en": "Watch local Chinese-language media for updates",
-            "ko": "현지 중국어 매체의 후속 공지 확인"
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
           },
-          "kind": "prep"
+          "kind": "upcoming"
         }
       ],
       "sources": [
@@ -2579,6 +2877,31 @@
           },
           "site": "Sinoquebec",
           "href": "https://www.sinoquebec.com/article-210804-1.html"
+        },
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        },
+        {
+          "title": {
+            "zh": "网友评论补充蒙特利尔时间地点",
+            "en": "A reader's comment with Montreal time and place",
+            "ko": "몬트리올 시간·장소 독자 댓글"
+          },
+          "site": {
+            "zh": "网友提供（Instagram 评论/私信）",
+            "en": "Shared by readers (Instagram comment/DM)",
+            "ko": "독자 제보(Instagram 댓글/DM)"
+          }
         }
       ]
     },
@@ -2700,28 +3023,28 @@
       "region": "eu",
       "lat": 48.857,
       "lng": 2.352,
-      "kind": "prep",
+      "kind": "upcoming",
       "events": [
         {
           "title": {
-            "zh": "巴黎亚裔游行（manif）",
-            "en": "Paris Asian march (manif)",
-            "ko": "파리 아시아계 행진(manif)"
+            "zh": "反亚裔歧视烛光集会",
+            "en": "Candlelight gathering against anti-Asian racism",
+            "ko": "반아시아 차별 반대 촛불 집회"
           },
           "date": {
-            "zh": "未定",
-            "en": "TBD",
-            "ko": "미정"
+            "zh": "12月13日（日）",
+            "en": "Sun, Dec 13",
+            "ko": "12월 13일(일)"
           },
           "time": {
-            "zh": "未定",
-            "en": "TBD",
-            "ko": "미정"
+            "zh": "14:00（巴黎时间）",
+            "en": "14:00 (Paris time)",
+            "ko": "14:00(파리 시간)"
           },
           "venue": {
-            "zh": "未知",
-            "en": "Unknown",
-            "ko": "알 수 없음"
+            "zh": "共和国广场 Place de la République（地点可能调整）",
+            "en": "Place de la République (place may change)",
+            "ko": "레퓌블리크 광장 Place de la République(장소 변경 가능)"
           },
           "org": {
             "zh": "一位巴黎网友（Threads）已向警方提交游行申请，等待批准；另有网友表示可帮忙办理流程和提供音响设备",
@@ -2733,11 +3056,11 @@
             "en": "Reply under the Threads posts below and follow for updates",
             "ko": "아래 Threads 원문에 댓글을 남기고 이후 소식 확인"
           },
-          "kind": "prep",
+          "kind": "upcoming",
           "note": {
-            "zh": "筹备中：尚无公布的日期和地点",
-            "en": "In preparation: no date or place announced yet",
-            "ko": "준비 중: 아직 날짜·장소 발표 없음"
+            "zh": "地点可能调整，出发前请查看主办方更新",
+            "en": "The place may change; check the organizer's updates before you go",
+            "ko": "장소가 바뀔 수 있으니 출발 전 주최 측 공지 확인"
           }
         }
       ],
@@ -2780,6 +3103,19 @@
             "ko": "Threads 원문"
           },
           "href": "https://www.threads.com/@shu_zzz/post/DgqkgKUjZhc"
+        },
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
         }
       ]
     },
@@ -3205,6 +3541,1108 @@
           "href": "https://x.com/i/status/2129803187398021509"
         }
       ]
+    },
+    {
+      "id": "princeton",
+      "name": {
+        "zh": "新泽西 Princeton",
+        "en": "Princeton, New Jersey",
+        "ko": "뉴저지 프린스턴"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 40.3487,
+      "lng": -74.6593,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）",
+            "en": "National Jacky Liang Day",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "13:00–14:00（Dealmoon 汇总）/ 14:00–16:00（协调人帖子）（ET）",
+            "en": "13:00–14:00 (Dealmoon roundup) / 14:00–16:00 (coordinator's post) (ET)",
+            "ko": "13:00–14:00(Dealmoon 정리) / 14:00–16:00(코디네이터 게시물)(ET)"
+          },
+          "venue": {
+            "zh": "Princeton Monument Park，Route 27 & Nassau Street",
+            "en": "Princeton Monument Park, Route 27 & Nassau Street",
+            "ko": "Princeton Monument Park, Route 27 & Nassau Street"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming",
+          "note": {
+            "zh": "两个来源时间不一致，出发前请确认；协调人帖子称 Tony Moon 将在此发言",
+            "en": "The two sources give different times, so check before you go; the coordinator's post says Tony Moon will speak here",
+            "ko": "두 출처의 시간이 달라 출발 전 확인 필요; 코디네이터 게시물에 따르면 Tony Moon이 이곳에서 발언 예정"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        },
+        {
+          "title": {
+            "zh": "Tony Moon 行程敲定：12/12 Princeton 集会发言",
+            "en": "Tony Moon's trip confirmed: speaking at the 12/12 Princeton rally",
+            "ko": "Tony Moon 일정 확정: 12/12 프린스턴 집회 발언"
+          },
+          "site": {
+            "zh": "X 原帖",
+            "en": "X post",
+            "ko": "X 원문"
+          },
+          "href": "https://x.com/michelle_z21331/status/2130506578780438674"
+        }
+      ]
+    },
+    {
+      "id": "njessex",
+      "name": {
+        "zh": "新泽西 Livingston · Millburn",
+        "en": "Livingston · Millburn, New Jersey",
+        "ko": "뉴저지 리빙스턴·밀번"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 40.77,
+      "lng": -74.33,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "Livingston 悼念集会",
+            "en": "Livingston memorial gathering",
+            "ko": "리빙스턴 추모 모임"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "15:30–17:00（ET）",
+            "en": "15:30–17:00 (ET)",
+            "ko": "15:30–17:00(ET)"
+          },
+          "venue": {
+            "zh": "357 S Livingston Ave, Livingston",
+            "en": "357 S Livingston Ave, Livingston",
+            "ko": "357 S Livingston Ave, Livingston"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        },
+        {
+          "title": {
+            "zh": "Millburn 悼念集会",
+            "en": "Millburn memorial gathering",
+            "ko": "밀번 추모 모임"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "16:00（ET）",
+            "en": "16:00 (ET)",
+            "ko": "16:00(ET)"
+          },
+          "venue": {
+            "zh": "Taylor Park, Millburn",
+            "en": "Taylor Park, Millburn",
+            "ko": "Taylor Park, Millburn"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        }
+      ]
+    },
+    {
+      "id": "irvine",
+      "name": {
+        "zh": "尔湾（橙县）",
+        "en": "Irvine (Orange County)",
+        "ko": "어바인(오렌지카운티)"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 33.684,
+      "lng": -117.826,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "橙县和平纪念集会",
+            "en": "Orange County peaceful memorial rally",
+            "ko": "오렌지카운티 평화 추모 집회"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "10:30–12:00（PT）",
+            "en": "10:30–12:00 (PT)",
+            "ko": "10:30–12:00(PT)"
+          },
+          "venue": {
+            "zh": "Irvine City Hall Lawn，1 Civic Center Plaza, Irvine, CA 92606",
+            "en": "Irvine City Hall Lawn, 1 Civic Center Plaza, Irvine, CA 92606",
+            "ko": "Irvine City Hall Lawn, 1 Civic Center Plaza, Irvine, CA 92606"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        },
+        {
+          "title": {
+            "zh": "橙县加入 National Jacky Liang Day",
+            "en": "Orange County joins National Jacky Liang Day",
+            "ko": "오렌지카운티, National Jacky Liang Day 참여"
+          },
+          "site": {
+            "zh": "X 原帖",
+            "en": "X post",
+            "ko": "X 원문"
+          },
+          "href": "https://x.com/peterye1977/status/2130515153183731984"
+        }
+      ]
+    },
+    {
+      "id": "riverside",
+      "name": {
+        "zh": "加州河滨市",
+        "en": "Riverside, California",
+        "ko": "캘리포니아 리버사이드"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 33.983,
+      "lng": -117.374,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "悼念集会",
+            "en": "Memorial gathering",
+            "ko": "추모 모임"
+          },
+          "date": {
+            "zh": "12月13日（日）",
+            "en": "Sun, Dec 13",
+            "ko": "12월 13일(일)"
+          },
+          "time": {
+            "zh": "14:00–16:00（PT）",
+            "en": "14:00–16:00 (PT)",
+            "ko": "14:00–16:00(PT)"
+          },
+          "venue": {
+            "zh": "Chinese Pavilion，3649 Mission Inn Avenue",
+            "en": "Chinese Pavilion, 3649 Mission Inn Avenue",
+            "ko": "Chinese Pavilion, 3649 Mission Inn Avenue"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        }
+      ]
+    },
+    {
+      "id": "oakland",
+      "name": {
+        "zh": "奥克兰",
+        "en": "Oakland",
+        "ko": "오클랜드"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 37.8,
+      "lng": -122.27,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "奥克兰唐人街悼念集会",
+            "en": "Oakland Chinatown memorial gathering",
+            "ko": "오클랜드 차이나타운 추모 모임"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "12:00（PT）",
+            "en": "12:00 (PT)",
+            "ko": "12:00(PT)"
+          },
+          "venue": {
+            "zh": "Pacific Renaissance Plaza（奥克兰唐人街）",
+            "en": "Pacific Renaissance Plaza (Oakland Chinatown)",
+            "ko": "Pacific Renaissance Plaza(오클랜드 차이나타운)"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        }
+      ]
+    },
+    {
+      "id": "fremont",
+      "name": {
+        "zh": "弗里蒙特 · 都柏林",
+        "en": "Fremont · Dublin",
+        "ko": "프리몬트·더블린"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 37.6,
+      "lng": -121.95,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "弗里蒙特悼念集会",
+            "en": "Fremont memorial gathering",
+            "ko": "프리몬트 추모 모임"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "15:30–16:30（PT）",
+            "en": "15:30–16:30 (PT)",
+            "ko": "15:30–16:30(PT)"
+          },
+          "venue": {
+            "zh": "Paseo Padre Pkwy 与 Walnut Ave 交叉口",
+            "en": "Paseo Padre Pkwy & Walnut Ave",
+            "ko": "Paseo Padre Pkwy & Walnut Ave"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        },
+        {
+          "title": {
+            "zh": "都柏林（加州）悼念集会",
+            "en": "Dublin (CA) memorial gathering",
+            "ko": "더블린(캘리포니아) 추모 모임"
+          },
+          "date": {
+            "zh": "12月13日（日）",
+            "en": "Sun, Dec 13",
+            "ko": "12월 13일(일)"
+          },
+          "time": {
+            "zh": "15:00（PT）",
+            "en": "15:00 (PT)",
+            "ko": "15:00(PT)"
+          },
+          "venue": {
+            "zh": "Emerald Glen Park, Dublin",
+            "en": "Emerald Glen Park, Dublin",
+            "ko": "Emerald Glen Park, Dublin"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        }
+      ]
+    },
+    {
+      "id": "stpaul",
+      "name": {
+        "zh": "明尼苏达 St. Paul",
+        "en": "St. Paul, Minnesota",
+        "ko": "미네소타 세인트폴"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 44.955,
+      "lng": -93.102,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）",
+            "en": "National Jacky Liang Day",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "14:00（CT）",
+            "en": "14:00 (CT)",
+            "ko": "14:00(CT)"
+          },
+          "venue": {
+            "zh": "Minnesota State Capitol Upper Mall（MLK Blvd 北侧）",
+            "en": "Minnesota State Capitol Upper Mall (north side of MLK Blvd)",
+            "ko": "미네소타 주 의사당 Upper Mall(MLK Blvd 북쪽)"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        }
+      ]
+    },
+    {
+      "id": "atlanta",
+      "name": {
+        "zh": "亚特兰大 · Doraville",
+        "en": "Atlanta · Doraville",
+        "ko": "애틀랜타·도라빌"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 33.9,
+      "lng": -84.27,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）",
+            "en": "National Jacky Liang Day",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "14:00–16:00（ET）",
+            "en": "14:00–16:00 (ET)",
+            "ko": "14:00–16:00(ET)"
+          },
+          "venue": {
+            "zh": "亚洲广场 Asian Square，5150 Buford Hwy",
+            "en": "Asian Square, 5150 Buford Hwy",
+            "ko": "Asian Square, 5150 Buford Hwy"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        }
+      ]
+    },
+    {
+      "id": "charlotte",
+      "name": {
+        "zh": "北卡 Charlotte",
+        "en": "Charlotte, North Carolina",
+        "ko": "노스캐롤라이나 샬럿"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 35.221,
+      "lng": -80.84,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）",
+            "en": "National Jacky Liang Day",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "13:30–14:30（ET）",
+            "en": "13:30–14:30 (ET)",
+            "ko": "13:30–14:30(ET)"
+          },
+          "venue": {
+            "zh": "Charlotte-Mecklenburg Government Center",
+            "en": "Charlotte-Mecklenburg Government Center",
+            "ko": "Charlotte-Mecklenburg Government Center"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        }
+      ]
+    },
+    {
+      "id": "columbiasc",
+      "name": {
+        "zh": "南卡 Columbia",
+        "en": "Columbia, South Carolina",
+        "ko": "사우스캐롤라이나 컬럼비아"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 34.0,
+      "lng": -81.033,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）",
+            "en": "National Jacky Liang Day",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "待公布",
+            "en": "To be announced",
+            "ko": "추후 공지"
+          },
+          "venue": {
+            "zh": "南卡州议会大厦北门广场，1100 Gervais St",
+            "en": "North entrance plaza of the SC State House, 1100 Gervais St",
+            "ko": "사우스캐롤라이나 주 의사당 북문 광장, 1100 Gervais St"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        }
+      ]
+    },
+    {
+      "id": "tampa",
+      "name": {
+        "zh": "坦帕",
+        "en": "Tampa",
+        "ko": "탬파"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 27.942,
+      "lng": -82.457,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）",
+            "en": "National Jacky Liang Day",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "10:00–14:00（ET）",
+            "en": "10:00–14:00 (ET)",
+            "ko": "10:00–14:00(ET)"
+          },
+          "venue": {
+            "zh": "Tampa Convention Center 外，333 S Franklin St",
+            "en": "Outside Tampa Convention Center, 333 S Franklin St",
+            "ko": "Tampa Convention Center 앞, 333 S Franklin St"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        }
+      ]
+    },
+    {
+      "id": "buffalo",
+      "name": {
+        "zh": "布法罗",
+        "en": "Buffalo, New York",
+        "ko": "버펄로"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 42.99,
+      "lng": -78.8,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）",
+            "en": "National Jacky Liang Day",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "16:30–17:30（ET）",
+            "en": "16:30–17:30 (ET)",
+            "ko": "16:30–17:30(ET)"
+          },
+          "venue": {
+            "zh": "Asia Food Market，2055 Niagara Falls Blvd, Amherst, NY",
+            "en": "Asia Food Market, 2055 Niagara Falls Blvd, Amherst, NY",
+            "ko": "Asia Food Market, 2055 Niagara Falls Blvd, Amherst, NY"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        }
+      ]
+    },
+    {
+      "id": "honolulu",
+      "name": {
+        "zh": "檀香山",
+        "en": "Honolulu",
+        "ko": "호놀룰루"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 21.307,
+      "lng": -157.857,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）",
+            "en": "National Jacky Liang Day",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "10:00–12:00（HST）",
+            "en": "10:00–12:00 (HST)",
+            "ko": "10:00–12:00(HST)"
+          },
+          "venue": {
+            "zh": "夏威夷州议会大厦，415 S. Beretania St.",
+            "en": "Hawaii State Capitol, 415 S. Beretania St.",
+            "ko": "하와이 주 의사당, 415 S. Beretania St."
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        }
+      ]
+    },
+    {
+      "id": "calgary",
+      "name": {
+        "zh": "卡尔加里",
+        "en": "Calgary",
+        "ko": "캘거리"
+      },
+      "country": {
+        "zh": "加拿大",
+        "en": "Canada",
+        "ko": "캐나다"
+      },
+      "region": "na",
+      "lat": 51.045,
+      "lng": -114.058,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "悼念集会",
+            "en": "Memorial gathering",
+            "ko": "추모 모임"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "12:00–14:00（MT）",
+            "en": "12:00–14:00 (MT)",
+            "ko": "12:00–14:00(MT)"
+          },
+          "venue": {
+            "zh": "卡尔加里市政厅广场 Municipal Plaza，800 Macleod Trail E",
+            "en": "Municipal Plaza (Calgary City Hall), 800 Macleod Trail E",
+            "ko": "캘거리 시청 Municipal Plaza, 800 Macleod Trail E"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        }
+      ]
+    },
+    {
+      "id": "manchester",
+      "name": {
+        "zh": "曼彻斯特",
+        "en": "Manchester",
+        "ko": "맨체스터"
+      },
+      "country": {
+        "zh": "英国",
+        "en": "United Kingdom",
+        "ko": "영국"
+      },
+      "region": "uk",
+      "lat": 53.478,
+      "lng": -2.244,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "悼念集会",
+            "en": "Memorial gathering",
+            "ko": "추모 모임"
+          },
+          "date": {
+            "zh": "12月13日（日）",
+            "en": "Sun, Dec 13",
+            "ko": "12월 13일(일)"
+          },
+          "time": {
+            "zh": "13:00–15:00（英国时间）",
+            "en": "13:00–15:00 (UK time)",
+            "ko": "13:00–15:00(영국 시간)"
+          },
+          "venue": {
+            "zh": "St Peter's Square（曼彻斯特中央图书馆外）",
+            "en": "St Peter's Square (outside Manchester Central Library)",
+            "ko": "St Peter's Square(맨체스터 중앙도서관 앞)"
+          },
+          "org": {
+            "zh": "当地华人社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Chinese community (part of National Jacky Liang Day)",
+            "ko": "현지 중국계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "Dealmoon：12月12–13日北美及海外集会时间地点汇总",
+            "en": "Dealmoon: roundup of Dec 12–13 rally times and places",
+            "ko": "Dealmoon: 12월 12–13일 집회 시간·장소 정리"
+          },
+          "site": {
+            "zh": "Dealmoon 社区汇总帖",
+            "en": "Dealmoon community roundup",
+            "ko": "Dealmoon 커뮤니티 정리글"
+          },
+          "href": "https://www.dealmoon.com/post/3283471"
+        }
+      ]
     }
   ],
   "footer": {
@@ -3437,9 +4875,9 @@
                 "ko": "대배심, 17세 피고인 기소"
               },
               "text": {
-                "zh": "大陪审团以二级谋杀、一级过失杀人等罪起诉 17 岁被告，按成人审理；案发时 12 岁（现 13 岁）的男孩依法在家事法庭受审，不能按成人审理。布鲁克林检方称目前证据不足以按仇恨犯罪起诉。",
-                "en": "A grand jury indicted the 17-year-old on counts including second-degree murder and first-degree manslaughter, to be tried as an adult. The boy, 12 at the time (now 13), is handled in Family Court and cannot be tried as an adult. Brooklyn prosecutors say the evidence does not currently support a hate-crime charge.",
-                "ko": "대배심은 17세 피고인을 2급 살인, 1급 과실치사 등 혐의로 기소했으며 성인으로 재판받습니다. 사건 당시 12세(현재 13세)였던 소년은 법에 따라 가정법원에서 다뤄지며 성인으로 재판받을 수 없습니다. 브루클린 검찰은 현재 증거로는 증오범죄로 기소하기 어렵다고 밝혔습니다."
+                "zh": "大陪审团以二级谋杀、一级过失杀人等罪起诉 17 岁被告，按成人审理；案发时 12 岁（现 13 岁）的男孩依法在家事法庭受审，不能按成人审理。布鲁克林检方称目前证据不足以按仇恨犯罪起诉。 同日，13 岁男孩在家事法庭被追加两项二级谋杀和一项一级过失杀人指控（按少年案件审理）。",
+                "en": "A grand jury indicted the 17-year-old on counts including second-degree murder and first-degree manslaughter, to be tried as an adult. The boy, 12 at the time (now 13), is handled in Family Court and cannot be tried as an adult. Brooklyn prosecutors say the evidence does not currently support a hate-crime charge. The same day, the 13-year-old was charged in Family Court with two counts of second-degree murder and one count of first-degree manslaughter (handled as a juvenile case).",
+                "ko": "대배심은 17세 피고인을 2급 살인, 1급 과실치사 등 혐의로 기소했으며 성인으로 재판받습니다. 사건 당시 12세(현재 13세)였던 소년은 법에 따라 가정법원에서 다뤄지며 성인으로 재판받을 수 없습니다. 브루클린 검찰은 현재 증거로는 증오범죄로 기소하기 어렵다고 밝혔습니다. 같은 날 13세 소년도 가정법원에서 2급 살인 2건과 1급 과실치사 1건으로 혐의가 추가됐습니다(소년 사건으로 처리)."
               },
               "links": [
                 {
@@ -3459,6 +4897,15 @@
                   },
                   "site": "NBC News",
                   "href": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+                },
+                {
+                  "title": {
+                    "zh": "NY Post：最年幼嫌疑人被正式控以谋杀",
+                    "en": "NY Post: youngest suspect officially charged with murder",
+                    "ko": "NY Post: 최연소 용의자 살인 혐의 정식 기소"
+                  },
+                  "site": "NY Post",
+                  "href": "https://nypost.com/2026/12/07/us-news/youngest-suspect-in-jacky-liang-subway-beating-officially-charged-with-murder/"
                 }
               ]
             },
@@ -3606,9 +5053,9 @@
                 "ko": "토니 문, 12/12 뉴욕 집회 참석 가능성 언급"
               },
               "text": {
-                "zh": "1992 年洛杉矶骚乱“屋顶上的韩国人”亲历者 Tony Moon 在 X 上问中文圈是否希望他去纽约集会讲几句，并请网友提供机票、住处和联络人；随后称“很有可能”12/12 到纽约。详见下方“Tony Moon”。他是否获主办方邀请或成行，待核实。",
-                "en": "Tony Moon, one of the “Rooftop Koreans” of the 1992 Los Angeles riots, asked Chinese-language X users whether they want him to speak at the New York rally and asked for a plane ticket, lodging and contacts; later he said there is a “high probability” he will be in New York on 12/12. See “Tony Moon” below. Whether organizers invited him or he goes is unverified.",
-                "ko": "1992년 LA 폭동 당시 ‘지붕 위의 한국인’ 중 한 명인 토니 문(Tony Moon)은 X에서 중국어권 이용자들에게 뉴욕 집회에서 발언해 주길 원하는지 묻고 항공권, 숙소, 연락처를 요청했으며, 이후 12/12 뉴욕에 갈 가능성이 “높다”고 밝혔습니다. 아래 ‘Tony Moon’ 참고. 주최 측 초청 여부와 실제 참석은 확인이 필요합니다."
+                "zh": "1992 年洛杉矶骚乱“屋顶上的韩国人”亲历者 Tony Moon 在 X 上问中文圈是否希望他去纽约集会讲几句，并请网友提供机票、住处和联络人；随后称“很有可能”12/12 到纽约。详见下方“Tony Moon”。他是否获主办方邀请或成行，待核实。 12月9日更新：协调人发帖称行程已敲定，他将在 12月12日新泽西 Princeton 集会上发言（见地图 Princeton）。",
+                "en": "Tony Moon, one of the “Rooftop Koreans” of the 1992 Los Angeles riots, asked Chinese-language X users whether they want him to speak at the New York rally and asked for a plane ticket, lodging and contacts; later he said there is a “high probability” he will be in New York on 12/12. See “Tony Moon” below. Whether organizers invited him or he goes is unverified. Update Dec 9: a coordinator posted that the trip is confirmed and he will speak at the Dec 12 rally in Princeton, NJ (see Princeton on the map).",
+                "ko": "1992년 LA 폭동 당시 ‘지붕 위의 한국인’ 중 한 명인 토니 문(Tony Moon)은 X에서 중국어권 이용자들에게 뉴욕 집회에서 발언해 주길 원하는지 묻고 항공권, 숙소, 연락처를 요청했으며, 이후 12/12 뉴욕에 갈 가능성이 “높다”고 밝혔습니다. 아래 ‘Tony Moon’ 참고. 주최 측 초청 여부와 실제 참석은 확인이 필요합니다. 12월 9일 업데이트: 코디네이터가 일정이 확정됐으며 12월 12일 뉴저지 프린스턴 집회에서 발언한다고 게시했습니다(지도의 프린스턴 참조)."
               },
               "links": [
                 {
@@ -3636,6 +5083,61 @@
                     "ko": "Sina News · RT"
                   },
                   "href": "https://www.sina.cn/news/detail/5373912317953654.html"
+                },
+                {
+                  "title": {
+                    "zh": "协调人帖子：行程敲定",
+                    "en": "Coordinator's post: trip confirmed",
+                    "ko": "코디네이터 게시물: 일정 확정"
+                  },
+                  "site": {
+                    "zh": "X 原帖",
+                    "en": "X post",
+                    "ko": "X 원문"
+                  },
+                  "href": "https://x.com/michelle_z21331/status/2130506578780438674"
+                }
+              ]
+            },
+            {
+              "date": {
+                "zh": "12月8日",
+                "en": "Dec 8",
+                "ko": "12월 8일"
+              },
+              "status": "ok",
+              "title": {
+                "zh": "美国众议院为梁杰财默哀",
+                "en": "US House holds a moment of silence",
+                "ko": "미 하원, 재키 량 묵념"
+              },
+              "text": {
+                "zh": "国会亚太裔党团（CAPAC）主席带领众议院两党议员起立默哀，悼念梁杰财。",
+                "en": "The chair of the Congressional Asian Pacific American Caucus (CAPAC) led a bipartisan moment of silence in the House for Jacky Liang.",
+                "ko": "의회 아시아태평양계 코커스(CAPAC) 의장이 하원에서 재키 량을 위한 초당적 묵념을 이끌었습니다."
+              },
+              "links": [
+                {
+                  "title": {
+                    "zh": "CAPAC 新闻稿",
+                    "en": "CAPAC press release",
+                    "ko": "CAPAC 보도자료"
+                  },
+                  "site": "CAPAC",
+                  "href": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang"
+                },
+                {
+                  "title": {
+                    "zh": "澎湃新闻视频",
+                    "en": "The Paper video",
+                    "ko": "펑파이 영상"
+                  },
+                  "site": {
+                    "zh": "澎湃新闻",
+                    "en": "The Paper",
+                    "ko": "펑파이"
+                  },
+                  "href": "https://www.thepaper.cn/newsDetail_forward_34658830"
                 }
               ]
             },
@@ -3795,9 +5297,9 @@
                 "ko": "참석 여부"
               },
               {
-                "zh": "待核实：主办方是否邀请他、他是否会在 12/12 发言，都没有官方消息。",
-                "en": "Unverified: there is no official word on whether organizers invited him or whether he will speak on 12/12.",
-                "ko": "확인 필요: 주최 측 초청 여부와 12/12 발언 여부에 대한 공식 발표는 없습니다."
+                "zh": "据协调人 12月9日发帖，行程已敲定：12月12日他将在新泽西 Princeton 集会上发言（具体时间两份来源不一致，见地图）。",
+                "en": "Per a coordinator's post on Dec 9, the trip is confirmed: he will speak at the Dec 12 rally in Princeton, NJ (the two sources give different times; see the map).",
+                "ko": "코디네이터의 12월 9일 게시물에 따르면 일정이 확정됐습니다: 12월 12일 뉴저지 프린스턴 집회에서 발언(두 출처의 시간이 달라 지도 참조)."
               }
             ],
             [
@@ -4618,9 +6120,9 @@
       "type": "bullets",
       "items": [
         {
-          "zh": "欧洲陆地：巴黎、柏林有人在筹备或讨论，但截至 12月8日 都没有公布日期和地点。海德堡：悼念点 12月9日–16日 在俾斯麦广场旁喷泉开放（已确认），周六 12月12日是否就地集会尚未决定。鹿特丹只有人表示有兴趣，法兰克福只有人询问；海牙、乌得勒支没有找到活动。",
-          "en": "Continental Europe: in Paris and Berlin people are preparing or discussing, but as of Dec 8 no date or place is published. Heidelberg: a memorial point is open Dec 9–16 at the fountain next to Bismarckplatz (confirmed); whether an on-site gathering takes place on Saturday, Dec 12 is not yet decided. In Rotterdam someone only expressed interest, in Frankfurt someone only asked; no events were found in The Hague or Utrecht.",
-          "ko": "유럽 대륙: 파리, 베를린에서는 준비·논의가 있지만 12월 8일 현재 날짜와 장소는 공개되지 않았습니다. 하이델베르크: 비스마르크 광장 옆 분수에서 12월 9–16일 추모 공간이 운영됩니다(확인됨). 토요일 12월 12일 현장 집회 개최 여부는 아직 결정되지 않았습니다. 로테르담은 관심 표명, 프랑크푸르트는 문의뿐이고 헤이그, 위트레흐트에서는 행사를 찾지 못했습니다."
+          "zh": "欧洲陆地：巴黎已公布 12月13日共和国广场集会（见地图）；柏林有人在讨论，截至 12月9日早上没有公布日期和地点。海德堡：悼念点 12月9日–16日 在俾斯麦广场旁喷泉开放（已确认），周六是否就地集会未定。网友评论提到巴塞罗那、米兰也有悼念或集会，但还没有找到公开的时间地点。鹿特丹、法兰克福只有询问。",
+          "en": "Continental Europe: Paris has announced a Dec 13 gathering at Place de la République (see map); Berlin is still only being discussed, with no date or place as of the morning of Dec 9. Heidelberg: a memorial point is open Dec 9–16 at the fountain next to Bismarckplatz (confirmed); a Saturday gathering is undecided. Readers' comments mention memorials or gatherings in Barcelona and Milan, but no public time or place has been found yet. Rotterdam and Frankfurt: only questions.",
+          "ko": "유럽 대륙: 파리는 12월 13일 레퓌블리크 광장 집회를 공지했습니다(지도 참조). 베를린은 논의만 있고 12월 9일 오전 현재 날짜·장소 미공개. 하이델베르크: 비스마르크 광장 옆 분수 추모 공간 12월 9–16일 운영(확인됨), 토요일 집회는 미정. 독자 댓글에 바르셀로나·밀라노 추모·집회 언급이 있으나 공개된 시간·장소는 아직 찾지 못했습니다. 로테르담·프랑크푸르트는 문의뿐."
         },
         {
           "zh": "日本：未找到任何集会，相关讨论只出现在 X 上。",
@@ -4628,9 +6130,9 @@
           "ko": "일본: 집회는 찾지 못했고 관련 논의는 X에서만 보입니다."
         },
         {
-          "zh": "美国 12 个城市只在 UCA 海报上列出，地点时间尚未公布：纽约、新泽西、费城、迈阿密、达拉斯、奥斯汀、圣迭戈、盐湖城、波特兰、匹兹堡、爱荷华城、洛杉矶。",
-          "en": "12 US cities appear only on the UCA poster, with place and time not yet announced: New York, New Jersey, Philadelphia, Miami, Dallas, Austin, San Diego, Salt Lake City, Portland, Pittsburgh, Iowa City, Los Angeles.",
-          "ko": "미국 12개 도시는 UCA 포스터에만 있고 장소와 시간이 아직 공개되지 않았습니다: 뉴욕, 뉴저지, 필라델피아, 마이애미, 댈러스, 오스틴, 샌디에이고, 솔트레이크시티, 포틀랜드, 피츠버그, 아이오와시티, 로스앤젤레스."
+          "zh": "美国以下城市只在 UCA 海报上列出，地点时间尚未公布：迈阿密、盐湖城、波特兰、匹兹堡。",
+          "en": "These US cities appear only on the UCA poster, with place and time not yet announced: Miami, Salt Lake City, Portland, Pittsburgh.",
+          "ko": "다음 미국 도시는 UCA 포스터에만 있고 장소·시간 미공개: 마이애미, 솔트레이크시티, 포틀랜드, 피츠버그."
         },
         {
           "zh": "12月8日已用登录状态查看 Threads 和 Instagram，欧洲条目据此更新。",
@@ -4661,6 +6163,56 @@
     "ko": "업데이트 기록"
   },
   "changelog": [
+    {
+      "time": {
+        "zh": "2026-12-09 07:30（柏林时间）",
+        "en": "2026-12-09 07:30 (Berlin time)",
+        "ko": "2026-12-09 07:30(베를린 시간)"
+      },
+      "zh": "根据公开汇总补齐美加多城 12月12–13日时间地点（洛杉矶、休斯敦、费城、达拉斯、圣迭戈、奥斯汀、爱荷华城、纽约市政厅等），并新增尔湾、Princeton、Livingston·Millburn、圣保罗、亚特兰大、夏洛特、哥伦比亚、坦帕、布法罗、檀香山、卡尔加里、河滨、奥克兰、弗里蒙特·都柏林。",
+      "en": "Filled in Dec 12–13 times and places for many US and Canadian cities from a public roundup (Los Angeles, Houston, Philadelphia, Dallas, San Diego, Austin, Iowa City, NYC City Hall and more), and added Irvine, Princeton, Livingston · Millburn, St. Paul, Atlanta, Charlotte, Columbia, Tampa, Buffalo, Honolulu, Calgary, Riverside, Oakland and Fremont · Dublin.",
+      "ko": "공개 정리글을 바탕으로 미국·캐나다 여러 도시의 12월 12–13일 시간·장소 보완(LA, 휴스턴, 필라델피아, 댈러스, 샌디에이고, 오스틴, 아이오와시티, 뉴욕 시청 등), 어바인, 프린스턴, 리빙스턴·밀번, 세인트폴, 애틀랜타, 샬럿, 컬럼비아, 탬파, 버펄로, 호놀룰루, 캘거리, 리버사이드, 오클랜드, 프리몬트·더블린 추가."
+    },
+    {
+      "time": {
+        "zh": "2026-12-09 07:30（柏林时间）",
+        "en": "2026-12-09 07:30 (Berlin time)",
+        "ko": "2026-12-09 07:30(베를린 시간)"
+      },
+      "zh": "蒙特利尔确定：12月12日 13:00 白求恩雕像下；新增曼彻斯特 12月13日 13:00–15:00；巴黎公布 12月13日 14:00 共和国广场烛光集会。",
+      "en": "Montreal confirmed: Dec 12, 13:00 at the Bethune statue; added Manchester, Dec 13, 13:00–15:00; Paris announced a candlelight gathering at Place de la République, Dec 13, 14:00.",
+      "ko": "몬트리올 확정: 12월 12일 13:00 베순 동상; 맨체스터 12월 13일 13:00–15:00 추가; 파리 12월 13일 14:00 레퓌블리크 광장 촛불 집회 공지."
+    },
+    {
+      "time": {
+        "zh": "2026-12-09 07:30（柏林时间）",
+        "en": "2026-12-09 07:30 (Berlin time)",
+        "ko": "2026-12-09 07:30(베를린 시간)"
+      },
+      "zh": "关键事件：13 岁嫌疑人在家事法庭被控谋杀；美国众议院默哀；Tony Moon 行程敲定，将在 Princeton 集会发言。",
+      "en": "Key events: the 13-year-old suspect charged with murder in Family Court; the US House held a moment of silence; Tony Moon's trip confirmed, speaking at the Princeton rally.",
+      "ko": "주요 사건: 13세 용의자 가정법원 살인 혐의 기소; 미 하원 묵념; Tony Moon 일정 확정, 프린스턴 집회 발언."
+    },
+    {
+      "time": {
+        "zh": "2026-12-09 07:30（柏林时间）",
+        "en": "2026-12-09 07:30 (Berlin time)",
+        "ko": "2026-12-09 07:30(베를린 시간)"
+      },
+      "zh": "上线 12月8日 22:40 积攒的更新：北卡 Raleigh 集会与 Cary 补充说明。",
+      "en": "Published the update held from Dec 8, 22:40: the Raleigh, NC rally and the Cary note.",
+      "ko": "12월 8일 22:40 보류분 게시: 노스캐롤라이나 롤리 집회와 캐리 설명."
+    },
+    {
+      "time": {
+        "zh": "2026-12-08 22:40（柏林时间）",
+        "en": "2026-12-08 22:40 (Berlin time)",
+        "ko": "2026-12-08 22:40(베를린 시간)"
+      },
+      "zh": "新增北卡 Raleigh：12月12日（六）13:00–14:00（暂定）北卡州府大厦和平纪念集会；Cary 烛光追思会补充说明。",
+      "en": "Added Raleigh, NC: peaceful memorial rally at the NC State Capitol, Sat Dec 12, 13:00–14:00 (tentative); added a note to the Cary candlelight vigil.",
+      "ko": "노스캐롤라이나 롤리 추가: 12월 12일(토) 13:00–14:00(잠정) 주 의사당 평화 추모 집회; 캐리 촛불 추모회 설명 보충."
+    },
     {
       "time": {
         "zh": "2026-12-08 19:10（柏林时间）",
