@@ -55,7 +55,10 @@
     const continents = el("g", { "aria-hidden": "true", class: "continents" }, svg);
     const pins = el("g", {}, svg);
     const labels = el("g", { "aria-hidden": "true", class: "city-labels" }, svg);
+    const secondaryLabels = el("g", {}, labels);
     const label = el("text", { class: "city-label" }, labels);
+    const measure = el("text", { class: "city-label-measure", visibility: "hidden" }, labels);
+    const labelMetrics = new Map();
 
     const projection = geoOrthographic().translate([CENTER, CENTER]).precision(0.35);
     const path = geoPath(projection, context);
@@ -109,18 +112,68 @@
       return Math.hypot(point[0] - CENTER, point[1] - CENTER) <= RADIUS - inset ? point : null;
     }
 
-    function showLabel(city, point) {
-      if (!city) {
-        label.textContent = "";
-        return;
+    function measureLabel(name) {
+      if (!labelMetrics.has(name)) {
+        measure.textContent = name;
+        const { x, y, width, height } = measure.getBBox();
+        labelMetrics.set(name, { left: x - 2, right: x + width + 2, top: y - 2, bottom: y + height + 2 });
       }
-      const [x, y] = point;
-      label.setAttribute("x", x);
-      label.setAttribute("y", y > 45 ? y - 12 : y + 22);
-      label.textContent = TT(city.name);
-      const box = label.getBBox();
-      const adjustment = Math.max(0, 8 - box.x) - Math.max(0, box.x + box.width - SIZE + 8);
-      label.setAttribute("x", x + adjustment);
+      return labelMetrics.get(name);
+    }
+
+    function renderLabels(visible, highlighted) {
+      const selected = visible.find(({ city }) => city.id === state.selected);
+      const primary = highlighted || selected;
+      secondaryLabels.replaceChildren();
+      label.textContent = "";
+      if (state.zoom === MIN_ZOOM && !primary) return;
+
+      const occupied = visible.map(({ city, point: [x, y] }) => {
+        const radius = city.id === state.selected ? 8 : 4;
+        return { left: x - radius, right: x + radius, top: y - radius, bottom: y + radius };
+      });
+
+      function place({ city, point: [x, y] }, isPrimary = false) {
+        const name = TT(city.name);
+        const metrics = measureLabel(name);
+        const middle = y - (metrics.top + metrics.bottom) / 2;
+        const candidates = [
+          [x, y - 10 - metrics.bottom],
+          [x + 10 - metrics.left, middle],
+          [x - 10 - metrics.right, middle],
+          [x, y + 10 - metrics.top],
+        ];
+        const boxAt = ([cx, cy]) => ({
+          left: cx + metrics.left, right: cx + metrics.right,
+          top: cy + metrics.top, bottom: cy + metrics.bottom,
+        });
+        let position = candidates.find((candidate) => {
+          const box = boxAt(candidate);
+          if (box.left < 6 || box.right > SIZE - 6 || box.top < 6 || box.bottom > SIZE - 6) return false;
+          return !occupied.some((other) =>
+            box.left < other.right && box.right > other.left && box.top < other.bottom && box.bottom > other.top
+          );
+        });
+        if (!position && isPrimary) {
+          position = [
+            Math.max(6 - metrics.left, Math.min(SIZE - 6 - metrics.right, x)),
+            Math.max(6 - metrics.top, y - 10 - metrics.bottom),
+          ];
+        }
+        if (!position) return;
+        const text = isPrimary ? label : el("text", { class: "city-label city-label-secondary" }, secondaryLabels);
+        text.setAttribute("x", position[0]);
+        text.setAttribute("y", position[1]);
+        text.textContent = name;
+        occupied.push(boxAt(position));
+      }
+
+      if (primary) place(primary, true);
+      if (state.zoom === MIN_ZOOM) return;
+      if (selected && selected !== primary) place(selected);
+      for (const marker of visible) {
+        if (marker !== primary && marker !== selected) place(marker);
+      }
     }
 
     function draw() {
@@ -145,11 +198,12 @@
       const ordered = CITIES.filter((city) => inFilter(city, state.filter));
       const selectedIndex = ordered.findIndex((city) => city.id === state.selected);
       if (selectedIndex >= 0) ordered.push(...ordered.splice(selectedIndex, 1));
-      let selectedCity, selectedPoint, focusTarget;
+      const visible = ordered.map(city => ({ city, point: visiblePoint([city.lng, city.lat], 5) }))
+        .filter(({ point }) => point);
+      let focusTarget;
       pins.replaceChildren();
-      for (const city of ordered) {
-        const point = visiblePoint([city.lng, city.lat], 5);
-        if (!point) continue;
+      for (const visibleMarker of visible) {
+        const { city, point } = visibleMarker;
         const [x, y] = point;
         const active = city.id === state.selected;
         const marker = el("g", {
@@ -163,15 +217,13 @@
         if (city.id === focused) focusTarget = marker;
         el("circle", { cx: x, cy: y, r: 7.5, class: "pin-hit" }, marker);
         if (active) {
-          selectedCity = city;
-          selectedPoint = point;
           el("circle", { cx: x, cy: y, r: 8, class: "pin-ring" }, marker);
         }
         el("circle", { cx: x, cy: y, r: active ? 4.5 : 3.2, class: "pin-dot" }, marker);
-        marker.addEventListener("pointerenter", () => { if (!drag) showLabel(city, point); });
-        marker.addEventListener("pointerleave", () => showLabel(selectedCity, selectedPoint));
-        marker.addEventListener("focus", () => showLabel(city, point));
-        marker.addEventListener("blur", () => showLabel(selectedCity, selectedPoint));
+        marker.addEventListener("pointerenter", () => { if (!drag && !pinch) renderLabels(visible, visibleMarker); });
+        marker.addEventListener("pointerleave", () => renderLabels(visible));
+        marker.addEventListener("focus", () => renderLabels(visible, visibleMarker));
+        marker.addEventListener("blur", () => renderLabels(visible));
         marker.addEventListener("click", () => { if (!moved) onSelect(city.id); });
         marker.addEventListener("keydown", (event) => {
           if (event.key !== "Enter" && event.key !== " ") return;
@@ -179,7 +231,7 @@
           onSelect(city.id);
         });
       }
-      showLabel(selectedCity, selectedPoint);
+      renderLabels(visible);
       focusTarget?.focus({ preventScroll: true });
     }
 
