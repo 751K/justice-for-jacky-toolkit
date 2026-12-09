@@ -4,6 +4,16 @@
     "en": "Memorial and Solidarity Events for Jacky Liang",
     "ko": "재키 량 추모·연대 행사"
   },
+  "siteTitleShort": {
+    "zh": "全球游行声援工具包",
+    "en": "Solidarity March Toolkit",
+    "ko": "연대 행진 툴킷"
+  },
+  "titleLines": [
+    "全球游行声援信息实时工具包",
+    "GLOBAL SOLIDARITY MARCH REAL-TIME TOOLKIT",
+    "전 세계 연대 행진 정보 실시간 툴킷"
+  ],
   "ui": {
     "map": {
       "zh": "活动地图",
@@ -220,9 +230,9 @@
   },
   "poster": "poster_v2.png",
   "posterAlt": {
-    "zh": "梁杰财悼念海报",
-    "en": "Memorial poster for Jacky Liang",
-    "ko": "재키 량 추모 포스터"
+    "zh": "黑底海报：梁杰财（Jacky Jie Cai Liang，42岁）黑白肖像，顶部为“全球游行声援信息实时工具包”中英韩三语标题，下方列出各城市名称",
+    "en": "Black poster: black-and-white portrait of Jacky Jie Cai Liang (age 42) under the trilingual title “Global Solidarity March Real-time Toolkit”, with the city names listed below",
+    "ko": "검은 배경 포스터: 재키 량(Jacky Jie Cai Liang, 42세)의 흑백 초상, 위쪽에 3개 국어 제목 “전 세계 연대 행진 정보 실시간 툴킷”, 아래에 도시 이름 목록"
   },
   "notice": {
     "zh": "出发前请查看主办方最新公告。",
@@ -5740,9 +5750,9 @@
     "ko": "초기 자료는 Grok의 도움을 받아 정리했습니다."
   },
   "intro": {
-    "zh": "按城市查看活动时间、地点与来源。",
-    "en": "Find event times, locations and sources by city.",
-    "ko": "도시별 행사 시간, 장소, 출처를 확인하세요."
+    "zh": "2026年11月25日，42岁的布鲁克林华人厨师梁杰财在纽约地铁遭三名未成年人殴打，12月4日不治身亡。此工具包实时汇总全球游行声援信息，与全球华人和亚裔社区站在一起。",
+    "en": "On 25 November 2026, Liang Jie Cai, a 42-year-old Chinese chef in Brooklyn, was beaten by three minors on the New York subway and died on 4 December. This toolkit gathers solidarity march information worldwide in real time, standing with Chinese and Asian communities everywhere.",
+    "ko": "2026년 11월 25일, 브루클린의 42세 중국계 요리사 량제차이가 뉴욕 지하철에서 미성년자 세 명에게 폭행당해 12월 4일 숨졌습니다. 이 툴킷은 전 세계 연대 행진 정보를 실시간으로 모아, 전 세계 중국계·아시아계 공동체와 함께합니다."
   },
   "changelogHeading": {
     "zh": "更新日志",

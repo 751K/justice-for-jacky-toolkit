@@ -246,7 +246,9 @@
     setMeta('meta[name="twitter:description"]', u("metaDesc"));
     setMeta('meta[property="og:image:alt"]', tt(D.posterAlt));
     setMeta('meta[name="twitter:image:alt"]', tt(D.posterAlt));
-    setText("page-title", tt(D.siteTitle));
+    setText("brand", tt(D.siteTitleShort));
+    LANGS.forEach(([code], index) => setText("title-" + code, D.titleLines[index]));
+    $("poster").alt = tt(D.posterAlt);
     setText("intro", tt(D.intro));
     setText("updated", tt(D.lastUpdated));
     setText("notice-text", tt(D.notice));
@@ -285,6 +287,7 @@
     renderAll();
   }
 
+  $("poster").src = D.poster;
   $("share-copy").addEventListener("click", copyPageLink);
   $("city-select").addEventListener("change", (e) => selectCity(e.target.value, true));
   const fly = { na: [-96, 40], eu: [10, 50], asia: [105, 35] };
