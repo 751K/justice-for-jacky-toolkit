@@ -214,7 +214,7 @@
 
     function setZoom(value, keepSelected = false) {
       const zoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, value));
-      if (zoom === state.zoom) return false;
+      if (zoom === state.zoom) return;
       if (keepSelected && zoom > state.zoom) {
         const city = CITIES.find((candidate) => candidate.id === state.selected);
         if (city) {
@@ -229,14 +229,15 @@
       state.zoom = zoom;
       onZoom(zoom, MIN_ZOOM, MAX_ZOOM);
       scheduleDraw();
-      return true;
     }
 
-    svg.addEventListener("wheel", (event) => {
+    root.addEventListener("wheel", (event) => {
+      // Keep wheel and trackpad momentum on the globe, including at the zoom limits.
+      event.preventDefault();
+      const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? root.clientHeight : 1;
       if (drag || pinch || !event.deltaY || Math.abs(event.deltaX) > Math.abs(event.deltaY)) return;
-      const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? svg.clientHeight : 1;
       const scale = Math.exp(-event.deltaY * unit * 0.0025);
-      if (setZoom(state.zoom * scale) || event.ctrlKey) event.preventDefault();
+      setZoom(state.zoom * scale);
     }, { passive: false });
 
     function pinchDistance() {
