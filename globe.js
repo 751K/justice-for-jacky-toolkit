@@ -12,9 +12,42 @@
   const MAX_ZOOM = 8;
   const { feature, geoDistance, geoGraticule, geoOrthographic, geoPath } = GlobeGeo;
   const topology = window.GLOBE_TOPOLOGY;
-  const land = feature(topology, topology.objects.land);
-  const coast = feature(topology, topology.objects.coastline);
-  const borders = feature(topology, topology.objects.borders);
+  function mapFeatures(source) {
+    return {
+      land: feature(source, source.objects.land),
+      coast: feature(source, source.objects.coastline),
+      borders: feature(source, source.objects.borders),
+    };
+  }
+  const detailedMap = mapFeatures(topology);
+  const motionMaps = new Map();
+  const packedRanks = window.GLOBE_MOTION_RANKS && atob(window.GLOBE_MOTION_RANKS);
+
+  function motionMap(zoom) {
+    if (!packedRanks) return detailedMap;
+    const rank = zoom < 2 ? 3 : zoom < 4 ? 2 : 1;
+    if (!motionMaps.has(rank)) {
+      let index = 0;
+      const arcs = topology.arcs.map((arc) => {
+        // TopoJSON positions are delta-encoded; keep skipped deltas in the next retained vertex.
+        let dx = 0, dy = 0;
+        const vertices = [];
+        for (const [x, y] of arc) {
+          dx += x;
+          dy += y;
+          const weight = (packedRanks.charCodeAt(index >> 2) >> ((index & 3) * 2)) & 3;
+          index++;
+          if (weight < rank) continue;
+          vertices.push([dx, dy]);
+          dx = dy = 0;
+        }
+        return vertices;
+      });
+      motionMaps.set(rank, mapFeatures({ ...topology, arcs }));
+    }
+    return motionMaps.get(rank);
+  }
+
   const grid = geoGraticule().step([30, 30])();
 
   function inFilter(city, filter) {
@@ -32,6 +65,7 @@
     const state = { center: D.centers.all.slice(), zoom: MIN_ZOOM, selected, filter };
     let animationFrame = 0;
     let drawFrame = 0;
+    let detailTimer = 0;
     let drag = null;
     let pinch = null;
     const touches = new Map();
@@ -81,7 +115,7 @@
       context.stroke();
     }
 
-    function drawBasemap() {
+    function drawBasemap({ land, coast, borders }) {
       context.clearRect(0, 0, SIZE, SIZE);
       context.save();
       context.beginPath();
@@ -176,15 +210,20 @@
       }
     }
 
-    function draw() {
+    function renderBasemap(inMotion) {
       const [longitude, latitude] = state.center;
-      const view = `${longitude},${latitude},${state.zoom}`;
-      if (view !== basemapView) {
-        projection.rotate([-longitude, -latitude]).scale(RADIUS * state.zoom);
-        drawBasemap();
-        basemapView = view;
-      }
+      const view = `${longitude},${latitude},${state.zoom},${inMotion}`;
+      if (view === basemapView) return;
+      const scale = RADIUS * state.zoom;
+      // Clip just beyond the canvas rim so zoomed views skip off-screen geometry.
+      const clipAngle = Math.asin(Math.min(1, (RADIUS + 2) / scale)) * 180 / Math.PI;
+      projection.rotate([-longitude, -latitude]).scale(scale).clipAngle(clipAngle);
+      drawBasemap(inMotion ? motionMap(state.zoom) : detailedMap);
+      basemapView = view;
+    }
 
+    function draw(inMotion = false) {
+      renderBasemap(inMotion);
       continents.replaceChildren();
       if (state.zoom === MIN_ZOOM) {
         for (const continent of D.continents) {
@@ -237,6 +276,9 @@
 
     function animateTo(target) {
       cancelAnimationFrame(animationFrame);
+      cancelAnimationFrame(drawFrame);
+      drawFrame = 0;
+      clearTimeout(detailTimer);
       const [longitude, latitude] = state.center;
       const delta = ((target[0] - longitude) % 360 + 540) % 360 - 180;
       if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -249,18 +291,24 @@
         const progress = Math.min(1, (now - start) / 550);
         const eased = progress * progress * (3 - 2 * progress);
         state.center = [longitude + delta * eased, latitude + (target[1] - latitude) * eased];
-        draw();
+        draw(progress < 1);
         if (progress < 1) animationFrame = requestAnimationFrame(step);
       }
       animationFrame = requestAnimationFrame(step);
     }
 
+    function deferDetail() {
+      clearTimeout(detailTimer);
+      detailTimer = setTimeout(() => renderBasemap(false), 140);
+    }
+
     function scheduleDraw() {
       cancelAnimationFrame(animationFrame);
+      deferDetail();
       if (drawFrame) return;
       drawFrame = requestAnimationFrame(() => {
         drawFrame = 0;
-        draw();
+        draw(true);
       });
     }
 
@@ -311,13 +359,15 @@
         touches.set(event.pointerId, point);
         if (touches.size > 1) {
           cancelAnimationFrame(animationFrame);
+          deferDetail();
           startPinch();
           return;
         }
       }
       if (!event.isPrimary) return;
       cancelAnimationFrame(animationFrame);
-      drag = { ...point, center: state.center, id: event.pointerId };
+      deferDetail();
+      drag = { ...point, center: state.center, width: svg.clientWidth, id: event.pointerId };
       moved = false;
     });
     svg.addEventListener("pointermove", (event) => {
@@ -339,7 +389,7 @@
         svg.setPointerCapture(drag.id);
       }
       if (!moved) return;
-      const speed = 0.35 * SIZE / (svg.clientWidth * state.zoom);
+      const speed = 0.35 * SIZE / (drag.width * state.zoom);
       const latitude = Math.max(-85, Math.min(85, drag.center[1] + dy * speed));
       state.center = [drag.center[0] - dx * speed, latitude];
       scheduleDraw();
@@ -355,7 +405,7 @@
       pinch = null;
       if (touches.size === 1) {
         const [[id, point]] = touches;
-        drag = { ...point, center: state.center, id };
+        drag = { ...point, center: state.center, width: svg.clientWidth, id };
       }
     }
 

@@ -63,7 +63,7 @@ h3{font-family:var(--mono);font-size:16px;margin:24px 0 8px;color:var(--neon2)}
 .globe-area{display:flex;flex-direction:column;align-items:center;gap:12px}
 #globe-wrap{position:relative;width:min(100%,580px);aspect-ratio:1}
 .globe-basemap,.globe-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.globe-basemap{filter:drop-shadow(0 10px 24px rgba(0,0,0,.4))}
+#globe-wrap::before{content:"";position:absolute;inset:4.6%;border-radius:50%;box-shadow:0 10px 24px rgba(0,0,0,.4)}
 .globe-svg{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
 .globe-svg:active{cursor:grabbing}
 .continents,.city-labels{pointer-events:none}
