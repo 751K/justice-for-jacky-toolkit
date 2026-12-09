@@ -278,9 +278,9 @@
     }
   },
   "mapCaption": {
-    "zh": "拖动地球，点击圆点查看当地活动",
-    "en": "Drag the globe, tap a dot to see local events",
-    "ko": "지구본을 드래그하고 점을 눌러 현지 행사를 확인하세요"
+    "zh": "拖动旋转 · 滚动或双指缩放 · 点城市查看活动",
+    "en": "Drag to rotate · Scroll or pinch to zoom · Select a city for events",
+    "ko": "드래그로 회전 · 스크롤 또는 두 손가락으로 확대·축소 · 도시를 선택해 행사 보기"
   },
   "legend": [
     {

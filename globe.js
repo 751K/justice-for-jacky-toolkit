@@ -8,6 +8,8 @@
   const SIZE = 520;
   const CENTER = SIZE / 2;
   const RADIUS = 236;
+  const MIN_ZOOM = 1;
+  const MAX_ZOOM = 3;
   const { feature, geoDistance, geoGraticule, geoOrthographic, geoPath } = GlobeGeo;
   const topology = window.GLOBE_TOPOLOGY;
   const land = feature(topology, topology.objects.land);
@@ -26,10 +28,13 @@
     return element;
   }
 
-  function createGlobe({ root, onSelect, selected, filter }) {
-    const state = { center: D.centers.all.slice(), zoom: 1, selected, filter };
-    let frame = 0;
+  function createGlobe({ root, onSelect, onZoom, selected, filter }) {
+    const state = { center: D.centers.all.slice(), zoom: MIN_ZOOM, selected, filter };
+    let animationFrame = 0;
+    let drawFrame = 0;
     let drag = null;
+    let pinch = null;
+    const touches = new Map();
     let moved = false;
     let basemapView = "";
 
@@ -128,7 +133,7 @@
       }
 
       continents.replaceChildren();
-      if (state.zoom === 1) {
+      if (state.zoom === MIN_ZOOM) {
         for (const continent of D.continents) {
           const point = visiblePoint([continent.lon, continent.lat], 29);
           if (!point) continue;
@@ -179,7 +184,7 @@
     }
 
     function animateTo(target) {
-      cancelAnimationFrame(frame);
+      cancelAnimationFrame(animationFrame);
       const [longitude, latitude] = state.center;
       const delta = ((target[0] - longitude) % 360 + 540) % 360 - 180;
       if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -193,18 +198,86 @@
         const eased = progress * progress * (3 - 2 * progress);
         state.center = [longitude + delta * eased, latitude + (target[1] - latitude) * eased];
         draw();
-        if (progress < 1) frame = requestAnimationFrame(step);
+        if (progress < 1) animationFrame = requestAnimationFrame(step);
       }
-      frame = requestAnimationFrame(step);
+      animationFrame = requestAnimationFrame(step);
+    }
+
+    function scheduleDraw() {
+      cancelAnimationFrame(animationFrame);
+      if (drawFrame) return;
+      drawFrame = requestAnimationFrame(() => {
+        drawFrame = 0;
+        draw();
+      });
+    }
+
+    function setZoom(value, keepSelected = false) {
+      const zoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, value));
+      if (zoom === state.zoom) return false;
+      if (keepSelected && zoom > state.zoom) {
+        const city = CITIES.find((candidate) => candidate.id === state.selected);
+        if (city) {
+          const location = [city.lng, city.lat];
+          const distance = geoDistance(state.center, location);
+          const radius = Math.sin(distance) * RADIUS;
+          if (distance < Math.PI / 2 && radius * state.zoom <= RADIUS - 5 && radius * zoom > RADIUS - 18) {
+            state.center = location;
+          }
+        }
+      }
+      state.zoom = zoom;
+      onZoom(zoom, MIN_ZOOM, MAX_ZOOM);
+      scheduleDraw();
+      return true;
+    }
+
+    svg.addEventListener("wheel", (event) => {
+      if (drag || pinch || !event.deltaY || Math.abs(event.deltaX) > Math.abs(event.deltaY)) return;
+      const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? svg.clientHeight : 1;
+      const scale = Math.exp(-event.deltaY * unit * 0.0025);
+      if (setZoom(state.zoom * scale) || event.ctrlKey) event.preventDefault();
+    }, { passive: false });
+
+    function pinchDistance() {
+      const [a, b] = Array.from(touches.values());
+      return Math.hypot(a.x - b.x, a.y - b.y);
+    }
+
+    function startPinch() {
+      pinch = { distance: Math.max(1, pinchDistance()), zoom: state.zoom };
+      drag = null;
+      moved = true;
+      for (const id of touches.keys()) svg.setPointerCapture(id);
     }
 
     svg.addEventListener("pointerdown", (event) => {
-      if (!event.isPrimary || event.button !== 0) return;
-      cancelAnimationFrame(frame);
-      drag = { x: event.clientX, y: event.clientY, center: state.center, id: event.pointerId };
+      if (event.button !== 0) return;
+      const point = { x: event.clientX, y: event.clientY };
+      if (event.pointerType === "touch") {
+        touches.set(event.pointerId, point);
+        if (touches.size > 1) {
+          cancelAnimationFrame(animationFrame);
+          startPinch();
+          return;
+        }
+      }
+      if (!event.isPrimary) return;
+      cancelAnimationFrame(animationFrame);
+      drag = { ...point, center: state.center, id: event.pointerId };
       moved = false;
     });
     svg.addEventListener("pointermove", (event) => {
+      if (touches.has(event.pointerId)) {
+        touches.set(event.pointerId, { x: event.clientX, y: event.clientY });
+        if (pinch) {
+          const distance = Math.max(1, pinchDistance());
+          const zoom = pinch.zoom * distance / pinch.distance;
+          setZoom(zoom);
+          if (zoom !== state.zoom) pinch = { distance, zoom: state.zoom };
+          return;
+        }
+      }
       if (!drag || drag.id !== event.pointerId) return;
       const dx = event.clientX - drag.x;
       const dy = event.clientY - drag.y;
@@ -216,13 +289,29 @@
       const speed = 0.35 * SIZE / (svg.clientWidth * state.zoom);
       const latitude = Math.max(-85, Math.min(85, drag.center[1] + dy * speed));
       state.center = [drag.center[0] - dx * speed, latitude];
-      cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(draw);
+      scheduleDraw();
     });
-    const endDrag = (event) => { if (drag?.id === event.pointerId) drag = null; };
-    svg.addEventListener("pointerup", endDrag);
-    svg.addEventListener("pointercancel", endDrag);
-    svg.addEventListener("pointerleave", endDrag);
+
+    function endPointer(event) {
+      if (drag?.id === event.pointerId) drag = null;
+      if (!touches.delete(event.pointerId) || !pinch) return;
+      if (touches.size > 1) {
+        startPinch();
+        return;
+      }
+      pinch = null;
+      if (touches.size === 1) {
+        const [[id, point]] = touches;
+        drag = { ...point, center: state.center, id };
+      }
+    }
+
+    svg.addEventListener("pointerup", endPointer);
+    svg.addEventListener("pointercancel", endPointer);
+    svg.addEventListener("pointerleave", (event) => {
+      if (event.pointerType !== "touch") endPointer(event);
+    });
+    onZoom(state.zoom, MIN_ZOOM, MAX_ZOOM);
 
     return {
       animateTo,
@@ -234,21 +323,7 @@
       },
       refresh() { svg.setAttribute("aria-label", TT(D.ui.globeAria)); draw(); },
       setFilter(value) { state.filter = value; animateTo(D.centers[value] || D.centers.all); },
-      zoomBy(delta) {
-        if (!delta) return state.zoom;
-        const zoom = Math.max(1, Math.min(3, state.zoom + delta));
-        const city = CITIES.find((candidate) => candidate.id === state.selected);
-        if (zoom > state.zoom && city) {
-          const location = [city.lng, city.lat];
-          const point = visiblePoint(location, 5);
-          if (point && Math.hypot(point[0] - CENTER, point[1] - CENTER) * zoom / state.zoom > RADIUS - 18) {
-            state.center = location;
-          }
-        }
-        state.zoom = zoom;
-        draw();
-        return zoom;
-      },
+      zoomBy(delta) { setZoom(state.zoom + delta, true); },
     };
   }
   window.createGlobe = createGlobe;

@@ -48,6 +48,7 @@
     selected: state.selected,
     filter: state.filter,
     onSelect: (id) => selectCity(id, false),
+    onZoom: syncZoom,
   });
 
   function selectCity(id, fly) {
@@ -295,14 +296,12 @@
   $("city-select").addEventListener("change", (e) => selectCity(e.target.value, true));
   const fly = { na: [-96, 40], eu: [10, 50], asia: [105, 35] };
   document.querySelectorAll("[data-fly]").forEach((b) => b.addEventListener("click", () => globe.animateTo(fly[b.getAttribute("data-fly")])));
-  const syncZoom = () => {
-    const z = globe.zoomBy(0);
-    $("zoom-out").disabled = z <= 1;
-    $("zoom-in").disabled = z >= 3;
-  };
-  $("zoom-out").addEventListener("click", () => { globe.zoomBy(-0.5); syncZoom(); });
-  $("zoom-in").addEventListener("click", () => { globe.zoomBy(0.5); syncZoom(); });
+  function syncZoom(zoom, min, max) {
+    $("zoom-out").disabled = zoom <= min;
+    $("zoom-in").disabled = zoom >= max;
+  }
+  $("zoom-out").addEventListener("click", () => globe.zoomBy(-0.5));
+  $("zoom-in").addEventListener("click", () => globe.zoomBy(0.5));
 
   renderAll();
-  syncZoom();
 })();
