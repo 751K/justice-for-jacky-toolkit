@@ -224,9 +224,9 @@
     }
   },
   "lastUpdated": {
-    "zh": "最后更新：2026年12月9日 08:19（柏林时间 CET）",
-    "en": "Last updated: Dec 9, 2026 08:19 (Berlin time, CET)",
-    "ko": "최종 업데이트: 2026년 12월 9일 08:19(베를린 시간 CET)"
+    "zh": "最后更新：2026年12月9日 10:05（柏林时间 CET）",
+    "en": "Last updated: Dec 9, 2026 10:05 (Berlin time, CET)",
+    "ko": "최종 업데이트: 2026년 12월 9일 10:05(베를린 시간 CET)"
   },
   "poster": "poster_v2.png",
   "posterAlt": {
@@ -247,13 +247,13 @@
     }
   },
   "donations": {
-    "amount": 9256474,
+    "amount": 9363742,
     "currency": "USD",
-    "donors": 125855,
-    "asOf": "2026-12-09 07:48",
+    "donors": 127130,
+    "asOf": "2026-12-09 10:04",
     "timezone": "Europe/Berlin",
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
-    "source": "GoFundMe page (currentAmount 9256474 USD, donationCount 125855), read 2026-12-09 07:48 Berlin time",
+    "source": "GoFundMe campaign data (current_amount 9363742 USD, donation_count 127130), read 2026-12-09 10:04 Berlin time",
     "labels": {
       "title": {
         "zh": "GoFundMe 当前捐款总额",
@@ -3357,8 +3357,46 @@
       "region": "eu",
       "lat": 52.52,
       "lng": 13.405,
-      "kind": "prep",
+      "kind": "unconfirmed",
       "events": [
+        {
+          "title": {
+            "zh": "柏林声援集会（暂定）",
+            "en": "Berlin solidarity demo (tentative)",
+            "ko": "베를린 연대 집회(잠정)"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "12:00（CET）",
+            "en": "12:00 (CET)",
+            "ko": "12:00(CET)"
+          },
+          "venue": {
+            "zh": "勃兰登堡门（Brandenburger Tor）",
+            "en": "Brandenburg Gate (Brandenburger Tor)",
+            "ko": "브란덴부르크 문(Brandenburger Tor)"
+          },
+          "org": {
+            "zh": "当地华人社区（网友私信提供，主办方未公开）",
+            "en": "Local Chinese community (shared via DM; organizer not public)",
+            "ko": "현지 중국계 커뮤니티(DM 제보, 주최 측 비공개)"
+          },
+          "join": {
+            "zh": "暂定安排，尚无公开渠道；出发前请关注本页更新",
+            "en": "Tentative; no public channel yet — check this page for updates before you go",
+            "ko": "잠정 일정, 공개 채널 없음 — 출발 전 이 페이지 업데이트 확인"
+          },
+          "kind": "unconfirmed",
+          "note": {
+            "zh": "待确认：仅见于网友私信，尚无公开帖子或新闻确认",
+            "en": "Unconfirmed: only from a reader's DM; no public post or news yet",
+            "ko": "확인 대기: 독자 DM 제보만 있음, 공개 게시물·뉴스 없음"
+          }
+        },
         {
           "title": {
             "zh": "反亚裔歧视海报 / 传单计划",
@@ -3444,6 +3482,18 @@
             "ko": "Threads 원문"
           },
           "href": "https://www.threads.com/@lilacblume_/post/DgpsDfwjdne"
+        },
+        {
+          "title": {
+            "zh": "柏林 12/12 勃兰登堡门集会（暂定，网友私信提供）",
+            "en": "Berlin 12/12 Brandenburg Gate demo (tentative, shared by a reader via DM)",
+            "ko": "베를린 12/12 브란덴부르크 문 집회(잠정, 독자 DM 제보)"
+          },
+          "site": {
+            "zh": "网友提供（Instagram 评论/私信）",
+            "en": "Shared by readers (Instagram comment/DM)",
+            "ko": "독자 제보(Instagram 댓글/DM)"
+          }
         }
       ]
     },
@@ -4957,6 +5007,748 @@
           "href": "https://www.dealmoon.com/post/3283471"
         }
       ]
+    },
+    {
+      "id": "denver",
+      "name": {
+        "zh": "丹佛",
+        "en": "Denver, Colorado",
+        "ko": "콜로라도 덴버"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 39.739,
+      "lng": -104.99,
+      "kind": "tbd",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）丹佛站",
+            "en": "National Jacky Liang Day — Denver, Colorado",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 콜로라도 덴버"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "venue": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "org": {
+            "zh": "美国华人联盟 UCA 发起，当地主办方待公布",
+            "en": "Initiated by the United Chinese Americans (UCA); local organizer to be announced",
+            "ko": "미국화인연맹 UCA 주도, 지역 주최 측 추후 공개"
+          },
+          "join": {
+            "zh": "现场参加；详情即将公布，出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; details coming soon — check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 세부 정보 곧 공개 — 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "tbd"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "orlando",
+      "name": {
+        "zh": "奥兰多",
+        "en": "Orlando, Florida",
+        "ko": "플로리다 올랜도"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 28.538,
+      "lng": -81.379,
+      "kind": "tbd",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）奥兰多站",
+            "en": "National Jacky Liang Day — Orlando, Florida",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 플로리다 올랜도"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "venue": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "org": {
+            "zh": "美国华人联盟 UCA 发起，当地主办方待公布",
+            "en": "Initiated by the United Chinese Americans (UCA); local organizer to be announced",
+            "ko": "미국화인연맹 UCA 주도, 지역 주최 측 추후 공개"
+          },
+          "join": {
+            "zh": "现场参加；详情即将公布，出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; details coming soon — check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 세부 정보 곧 공개 — 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "tbd"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "grandrapids",
+      "name": {
+        "zh": "密歇根 Grand Rapids",
+        "en": "Grand Rapids, Michigan",
+        "ko": "미시간 그랜드래피즈"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 42.963,
+      "lng": -85.668,
+      "kind": "tbd",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）密歇根 Grand Rapids站",
+            "en": "National Jacky Liang Day — Grand Rapids, Michigan",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 미시간 그랜드래피즈"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "venue": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "org": {
+            "zh": "美国华人联盟 UCA 发起，当地主办方待公布",
+            "en": "Initiated by the United Chinese Americans (UCA); local organizer to be announced",
+            "ko": "미국화인연맹 UCA 주도, 지역 주최 측 추후 공개"
+          },
+          "join": {
+            "zh": "现场参加；详情即将公布，出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; details coming soon — check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 세부 정보 곧 공개 — 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "tbd"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "albany",
+      "name": {
+        "zh": "纽约州 Albany",
+        "en": "Albany, New York",
+        "ko": "뉴욕주 올버니"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 42.652,
+      "lng": -73.756,
+      "kind": "tbd",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）纽约州 Albany站",
+            "en": "National Jacky Liang Day — Albany, New York",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 뉴욕주 올버니"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "venue": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "org": {
+            "zh": "美国华人联盟 UCA 发起，当地主办方待公布",
+            "en": "Initiated by the United Chinese Americans (UCA); local organizer to be announced",
+            "ko": "미국화인연맹 UCA 주도, 지역 주최 측 추후 공개"
+          },
+          "join": {
+            "zh": "现场参加；详情即将公布，出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; details coming soon — check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 세부 정보 곧 공개 — 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "tbd"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "cincinnati",
+      "name": {
+        "zh": "辛辛那提",
+        "en": "Cincinnati, Ohio",
+        "ko": "오하이오 신시내티"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 39.103,
+      "lng": -84.512,
+      "kind": "tbd",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）辛辛那提站",
+            "en": "National Jacky Liang Day — Cincinnati, Ohio",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 오하이오 신시내티"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "venue": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "org": {
+            "zh": "美国华人联盟 UCA 发起，当地主办方待公布",
+            "en": "Initiated by the United Chinese Americans (UCA); local organizer to be announced",
+            "ko": "미국화인연맹 UCA 주도, 지역 주최 측 추후 공개"
+          },
+          "join": {
+            "zh": "现场参加；详情即将公布，出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; details coming soon — check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 세부 정보 곧 공개 — 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "tbd"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "cleveland",
+      "name": {
+        "zh": "克利夫兰",
+        "en": "Cleveland, Ohio",
+        "ko": "오하이오 클리블랜드"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 41.499,
+      "lng": -81.694,
+      "kind": "tbd",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）克利夫兰站",
+            "en": "National Jacky Liang Day — Cleveland, Ohio",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 오하이오 클리블랜드"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "venue": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "org": {
+            "zh": "美国华人联盟 UCA 发起，当地主办方待公布",
+            "en": "Initiated by the United Chinese Americans (UCA); local organizer to be announced",
+            "ko": "미국화인연맹 UCA 주도, 지역 주최 측 추후 공개"
+          },
+          "join": {
+            "zh": "现场参加；详情即将公布，出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; details coming soon — check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 세부 정보 곧 공개 — 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "tbd"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "columbus",
+      "name": {
+        "zh": "哥伦布（俄亥俄）",
+        "en": "Columbus, Ohio",
+        "ko": "오하이오 콜럼버스"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 39.961,
+      "lng": -82.999,
+      "kind": "tbd",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）哥伦布（俄亥俄）站",
+            "en": "National Jacky Liang Day — Columbus, Ohio",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 오하이오 콜럼버스"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "venue": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "org": {
+            "zh": "美国华人联盟 UCA 发起，当地主办方待公布",
+            "en": "Initiated by the United Chinese Americans (UCA); local organizer to be announced",
+            "ko": "미국화인연맹 UCA 주도, 지역 주최 측 추후 공개"
+          },
+          "join": {
+            "zh": "现场参加；详情即将公布，出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; details coming soon — check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 세부 정보 곧 공개 — 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "tbd"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "memphis",
+      "name": {
+        "zh": "孟菲斯",
+        "en": "Memphis, Tennessee",
+        "ko": "테네시 멤피스"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 35.149,
+      "lng": -90.049,
+      "kind": "tbd",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）孟菲斯站",
+            "en": "National Jacky Liang Day — Memphis, Tennessee",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 테네시 멤피스"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "venue": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "org": {
+            "zh": "美国华人联盟 UCA 发起，当地主办方待公布",
+            "en": "Initiated by the United Chinese Americans (UCA); local organizer to be announced",
+            "ko": "미국화인연맹 UCA 주도, 지역 주최 측 추후 공개"
+          },
+          "join": {
+            "zh": "现场参加；详情即将公布，出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; details coming soon — check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 세부 정보 곧 공개 — 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "tbd"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "madison",
+      "name": {
+        "zh": "麦迪逊（威斯康星）",
+        "en": "Madison, Wisconsin",
+        "ko": "위스콘신 매디슨"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 43.073,
+      "lng": -89.401,
+      "kind": "tbd",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day（全美梁杰财纪念日）麦迪逊（威斯康星）站",
+            "en": "National Jacky Liang Day — Madison, Wisconsin",
+            "ko": "National Jacky Liang Day(전미 재키 량 추모의 날) 위스콘신 매디슨"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "venue": {
+            "zh": "未公布（详情即将公布）",
+            "en": "Not announced (details coming soon)",
+            "ko": "미공개(곧 공개)"
+          },
+          "org": {
+            "zh": "美国华人联盟 UCA 发起，当地主办方待公布",
+            "en": "Initiated by the United Chinese Americans (UCA); local organizer to be announced",
+            "ko": "미국화인연맹 UCA 주도, 지역 주최 측 추후 공개"
+          },
+          "join": {
+            "zh": "现场参加；详情即将公布，出发前以 UCA 页面及当地主办方最新通知为准",
+            "en": "Attend in person; details coming soon — check the UCA page and local organizers before you go",
+            "ko": "현장 참석; 세부 정보 곧 공개 — 출발 전 UCA 페이지와 현지 주최 측 공지 확인"
+          },
+          "kind": "tbd"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
+    },
+    {
+      "id": "stlouis",
+      "name": {
+        "zh": "圣路易斯",
+        "en": "St. Louis, Missouri",
+        "ko": "미주리 세인트루이스"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 38.627,
+      "lng": -90.199,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "National Jacky Liang Day 圣路易斯烛光悼念会",
+            "en": "National Jacky Liang Day vigil — St. Louis",
+            "ko": "National Jacky Liang Day 세인트루이스 추모 집회"
+          },
+          "date": {
+            "zh": "12月12日（六）",
+            "en": "Sat, Dec 12",
+            "ko": "12월 12일(토)"
+          },
+          "time": {
+            "zh": "10:00（CT）",
+            "en": "10:00 (CT)",
+            "ko": "10:00(CT)"
+          },
+          "venue": {
+            "zh": "Modern Chinese School",
+            "en": "Modern Chinese School",
+            "ko": "Modern Chinese School"
+          },
+          "org": {
+            "zh": "当地亚太裔社区（National Jacky Liang Day 响应城市）",
+            "en": "Local Asian Pacific American community (part of National Jacky Liang Day)",
+            "ko": "현지 아시아태평양계 커뮤니티(National Jacky Liang Day 참여 도시)"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming",
+          "note": {
+            "zh": "另：当地 Corner 17 中餐馆三家分店 12月11日（五）全部利润捐给家属",
+            "en": "Also: all three Corner 17 restaurant locations donate 100% of Friday (Dec 11) profits to the family",
+            "ko": "또한: Corner 17 중식당 3개 지점이 12월 11일(금) 수익 전액을 유족에게 기부"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "KSDK：圣路易斯亚太裔社区为纽约厨师遇害发声",
+            "en": "KSDK: St. Louis Asian Pacific American community rallies for justice",
+            "ko": "KSDK: 세인트루이스 아시아태평양계 커뮤니티 정의 촉구"
+          },
+          "site": {
+            "zh": "KSDK 5 On Your Side 新闻",
+            "en": "KSDK 5 On Your Side news",
+            "ko": "KSDK 5 On Your Side 뉴스"
+          },
+          "href": "https://www.ksdk.com/article/news/crime/st-louis-asian-pacific-american-community-rallies-for-justice-nyc-chef-dies-from-subway-beating/63-d8775069-da99-4f05-a82e-013930403e3f"
+        }
+      ]
+    },
+    {
+      "id": "cherryhill",
+      "name": {
+        "zh": "新泽西 Cherry Hill",
+        "en": "Cherry Hill, New Jersey",
+        "ko": "뉴저지 체리힐"
+      },
+      "country": {
+        "zh": "美国",
+        "en": "United States",
+        "ko": "미국"
+      },
+      "region": "na",
+      "lat": 39.934,
+      "lng": -75.031,
+      "kind": "upcoming",
+      "events": [
+        {
+          "title": {
+            "zh": "南泽西梁杰财悼念集会",
+            "en": "South Jersey memorial rally for Jacky Liang",
+            "ko": "사우스저지 재키 량 추모 집회"
+          },
+          "date": {
+            "zh": "12月19日（六）（雨天顺延至12月20日（日））",
+            "en": "Sat, Dec 19 (rain date Sun, Dec 20)",
+            "ko": "12월 19일(토) (우천 시 12월 20일(일))"
+          },
+          "time": {
+            "zh": "17:30–19:00（ET）",
+            "en": "17:30–19:00 (ET)",
+            "ko": "17:30–19:00(ET)"
+          },
+          "venue": {
+            "zh": "Marlton Plaza（家和超市广场），2005 E Marlton Pike",
+            "en": "Marlton Plaza (Jiahe supermarket plaza), 2005 E Marlton Pike",
+            "ko": "Marlton Plaza(지아허 슈퍼마켓 광장), 2005 E Marlton Pike"
+          },
+          "org": {
+            "zh": "Asian American Alliance in South Jersey",
+            "en": "Asian American Alliance in South Jersey",
+            "ko": "Asian American Alliance in South Jersey"
+          },
+          "join": {
+            "zh": "现场参加；出发前以当地主办方最新通知为准",
+            "en": "Attend in person; check the local organizer's latest notice before you go",
+            "ko": "현장 참석; 출발 전 현지 주최 측 최신 공지 확인"
+          },
+          "kind": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "title": {
+            "zh": "UCA 官方页面：12/12 全美梁杰财纪念日集会地图",
+            "en": "Official UCA page: 12/12 National Jacky Liang Day rally map",
+            "ko": "UCA 공식 페이지: 12/12 전미 재키 량 추모의 날 집회 지도"
+          },
+          "site": {
+            "zh": "美国华人联盟 UCA",
+            "en": "United Chinese Americans (UCA)",
+            "ko": "미국화인연맹 UCA"
+          },
+          "href": "https://ucausa.org/national-rally"
+        }
+      ]
     }
   ],
   "footer": {
@@ -6259,6 +7051,21 @@
     "ko": "업데이트 기록"
   },
   "changelog": [
+    {
+      "time": {
+        "zh": "2026-12-09 10:05（柏林时间）",
+        "en": "2026-12-09 10:05 (Berlin time)",
+        "ko": "2026-12-09 10:05(베를린 시간)"
+      },
+      "zh": "新增圣路易斯（12月12日 10:00 Modern Chinese School 悼念会）、新泽西 Cherry Hill（12月19日 17:30–19:00 Marlton Plaza）；另据 UCA 页面新增丹佛、奥兰多、Grand Rapids、Albany、辛辛那提、克利夫兰、哥伦布、孟菲斯、麦迪逊（12月12日，详情待公布）。柏林新增 12月12日（六）12:00 勃兰登堡门集会（暂定，待确认）。",
+      "en": "Added St. Louis (Dec 12, 10:00 vigil at Modern Chinese School) and Cherry Hill, NJ (Dec 19, 17:30–19:00, Marlton Plaza); per the UCA page also added Denver, Orlando, Grand Rapids, Albany, Cincinnati, Cleveland, Columbus, Memphis and Madison (Dec 12, details TBA). Berlin: tentative demo Sat Dec 12, 12:00 at the Brandenburg Gate (unconfirmed).",
+      "ko": "세인트루이스(12월 12일 10:00 Modern Chinese School 추모 집회), 뉴저지 체리힐(12월 19일 17:30–19:00 Marlton Plaza) 추가; UCA 페이지에 따라 덴버, 올랜도, 그랜드래피즈, 올버니, 신시내티, 클리블랜드, 콜럼버스, 멤피스, 매디슨(12월 12일, 세부 정보 추후 공개)도 추가. 베를린: 12월 12일(토) 12:00 브란덴부르크 문 집회(잠정, 확인 대기) 추가.",
+      "brief": {
+        "zh": "新增圣路易斯、Cherry Hill 等 11 个美国城市；\n柏林 12/12 勃兰登堡门集会（待确认）",
+        "en": "Added 11 more US cities incl. St. Louis and Cherry Hill; Berlin 12/12 Brandenburg Gate demo (unconfirmed)",
+        "ko": "세인트루이스·체리힐 등 미국 11개 도시 추가;\n베를린 12/12 브란덴부르크 문 집회(확인 대기)"
+      }
+    },
     {
       "time": {
         "zh": "2026-12-09 07:45（柏林时间）",
