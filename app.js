@@ -14,7 +14,8 @@
   const u = (k) => tt(UI[k]);
   const E = (x) => esc(tt(x));
 
-  const state = { filter: "all", selected: "london", listFilter: "all" };
+  const state = { filter: "all", selected: "london", listFilter: "all", listPage: 1 };
+  const PAGE_SIZE = 10;
   const countFor = (f) => D.cities.filter((c) => window.inFilter(c, f)).length;
   const cityById = (id) => D.cities.find((c) => c.id === id);
 
@@ -85,9 +86,44 @@
     const rows = D.cities.filter((c) => window.inFilter(c, state.listFilter)).flatMap((c) =>
       c.events.map((e) => [tt(c.name), tt(e.date), tt(e.time), tt(e.venue), tt(e.org), e.kind || c.kind])
     );
-    $("list-body").innerHTML = rows.map((r) =>
+    const pages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
+    if (state.listPage > pages) state.listPage = pages;
+    if (state.listPage < 1) state.listPage = 1;
+    const start = (state.listPage - 1) * PAGE_SIZE;
+    $("list-body").innerHTML = rows.slice(start, start + PAGE_SIZE).map((r) =>
       "<tr><td>" + esc(r[0]) + "</td><td>" + esc(r[1]) + "</td><td>" + esc(r[2]) + "</td><td>" + esc(r[3]) + "</td><td>" + esc(r[4]) + "</td><td>" + pill(r[5]) + "</td></tr>"
     ).join("");
+    renderPager(pages, rows.length);
+  }
+  function renderPager(pages, total) {
+    const nav = $("list-pager");
+    nav.textContent = "";
+    nav.setAttribute("aria-label", u("pagerAria"));
+    nav.hidden = pages <= 1;
+    if (pages <= 1) return;
+    const mk = (label, page, opts) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "btn pg-btn" + (opts && opts.active ? " active" : "");
+      b.textContent = label;
+      if (opts && opts.aria) b.setAttribute("aria-label", opts.aria);
+      if (opts && opts.active) b.setAttribute("aria-current", "page");
+      if (opts && opts.disabled) b.disabled = true;
+      b.addEventListener("click", () => goPage(page));
+      return b;
+    };
+    const cur = state.listPage;
+    nav.appendChild(mk(u("prevPage"), cur - 1, { disabled: cur <= 1 }));
+    for (let p = 1; p <= pages; p++) nav.appendChild(mk(String(p), p, { active: p === cur, aria: u("pageN").replace("{n}", p) }));
+    nav.appendChild(mk(u("nextPage"), cur + 1, { disabled: cur >= pages }));
+    const info = document.createElement("div");
+    info.className = "pager-info";
+    info.textContent = u("pageInfo").replace("{p}", cur).replace("{n}", pages).replace("{t}", total);
+    nav.appendChild(info);
+  }
+  function goPage(p) {
+    state.listPage = p;
+    renderTable();
   }
 
   const STATUS = { ok: "st_ok", partial: "st_partial", unverified: "st_unv", plan: "st_plan" };
@@ -168,6 +204,24 @@
     $("legend").innerHTML = D.legend.map((l) => '<span class="legend-item k-' + esc(l.k) + '"><i></i>' + E(l.label) + "</span>").join("");
   };
 
+  function renderDonations() {
+    const box = $("donations");
+    const dn = D.donations;
+    if (!box) return;
+    box.hidden = !dn || dn.amount == null;
+    if (box.hidden) return;
+    const L = dn.labels || {};
+    const sym = dn.currency === "USD" ? "$" : (dn.currency ? dn.currency + " " : "");
+    const num = (n) => Number(n).toLocaleString("en-US");
+    setText("don-title", tt(L.title) || "");
+    setText("don-amount", sym + num(dn.amount));
+    setText("don-donors", dn.donors != null ? num(dn.donors) + " " + (tt(L.donors) || "") : "");
+    setText("don-asof", dn.asOf ? (tt(L.asOf) || "{t}").replace("{t}", dn.asOf) : "");
+    const link = $("don-link");
+    link.textContent = tt(L.button) || "GoFundMe";
+    if (dn.url) link.href = dn.url; else link.removeAttribute("href");
+  }
+
   function setMapFilter(f) {
     state.filter = f;
     const city = cityById(state.selected);
@@ -181,6 +235,7 @@
   }
   function setListFilter(f) {
     state.listFilter = f;
+    state.listPage = 1;
     seg($("list-seg"), () => state.listFilter, setListFilter);
     renderTable();
   }
@@ -226,6 +281,7 @@
     renderStatic();
     seg($("map-seg"), () => state.filter, setMapFilter);
     seg($("list-seg"), () => state.listFilter, setListFilter);
+    renderDonations();
     renderCitySelect(); renderCityPanel(); renderTable(); renderSections(); renderChangelog(); renderLegend();
     globe.refresh();
   }
