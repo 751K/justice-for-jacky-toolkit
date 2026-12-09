@@ -300,8 +300,8 @@
     $("zoom-out").disabled = zoom <= min;
     $("zoom-in").disabled = zoom >= max;
   }
-  $("zoom-out").addEventListener("click", () => globe.zoomBy(-0.5));
-  $("zoom-in").addEventListener("click", () => globe.zoomBy(0.5));
+  $("zoom-out").addEventListener("click", () => globe.zoomBy(1 / Math.SQRT2));
+  $("zoom-in").addEventListener("click", () => globe.zoomBy(Math.SQRT2));
 
   renderAll();
 })();

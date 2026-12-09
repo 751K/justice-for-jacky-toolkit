@@ -9,7 +9,7 @@
   const CENTER = SIZE / 2;
   const RADIUS = 236;
   const MIN_ZOOM = 1;
-  const MAX_ZOOM = 3;
+  const MAX_ZOOM = 8;
   const { feature, geoDistance, geoGraticule, geoOrthographic, geoPath } = GlobeGeo;
   const topology = window.GLOBE_TOPOLOGY;
   const land = feature(topology, topology.objects.land);
@@ -324,7 +324,7 @@
       },
       refresh() { svg.setAttribute("aria-label", TT(D.ui.globeAria)); draw(); },
       setFilter(value) { state.filter = value; animateTo(D.centers[value] || D.centers.all); },
-      zoomBy(delta) { setZoom(state.zoom + delta, true); },
+      zoomBy(factor) { setZoom(state.zoom * factor, true); },
     };
   }
   window.createGlobe = createGlobe;
